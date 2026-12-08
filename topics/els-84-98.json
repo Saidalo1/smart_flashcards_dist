@@ -1,0 +1,656 @@
+[
+  {
+    "english": "decline",
+    "uzbek": "kamaymoq, pasaymoq",
+    "hint": "Birth rates continue to decline.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "flipped",
+    "uzbek": "ag'darildi, taqlab oshdi",
+    "hint": "He flipped over the bar.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "contractor",
+    "uzbek": "pudratchi, quruvchi",
+    "hint": "They hired a contractor to build the house.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "whistling",
+    "uzbek": "hushtak chalayotgan (shamol haqida)",
+    "hint": "The wind was whistling through the trees.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "hull",
+    "uzbek": "kemaning tanasi",
+    "hint": "The hull was torn open by the iceberg.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "hammered at",
+    "uzbek": "qayta-qayta ta'kidlangan",
+    "hint": "He hammered at this point in every lesson.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "optimism",
+    "uzbek": "optimizm, umidvorlik",
+    "hint": "She looks at the future with optimism.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "devoted",
+    "uzbek": "bag'ishlagan",
+    "hint": "She devoted her life to education.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "solid",
+    "uzbek": "mustahkam, pishiq",
+    "hint": "They built a solid driveway.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "marvels",
+    "uzbek": "mo''jizalar, ajoyibotlar",
+    "hint": "Technology brought many marvels to people.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "reassured",
+    "uzbek": "tinchlantirildi, ishontirildi",
+    "hint": "He was reassured by her words.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "landing (a job)",
+    "uzbek": "ish topish, ishga joylashish",
+    "hint": "She succeeded in landing a good job.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "suppressed",
+    "uzbek": "bostirilgan",
+    "hint": "Suppressed anger can cause illness.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "accelerate",
+    "uzbek": "tezlashtirmoq",
+    "hint": "Change will only accelerate in the future.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "uncharted waters",
+    "uzbek": "notanish, yangi vaziyat",
+    "hint": "We are moving into uncharted waters.",
+    "category": "ELS 84-98 (1-15)"
+  },
+  {
+    "english": "twisted",
+    "uzbek": "burildi, egildi",
+    "hint": "She twisted her body in the air.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "challenging",
+    "uzbek": "qiyin, sa'y-harakat talab qiladigan",
+    "hint": "It was a challenging task.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "bid",
+    "uzbek": "taklif narxi",
+    "hint": "He submitted a bid for the project.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "maintained",
+    "uzbek": "saqlab turilgan, davom etgan",
+    "hint": "The pressure was maintained for hours.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "whirls",
+    "uzbek": "aylanishlar",
+    "hint": "The dancer did a series of whirls.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "bolstered",
+    "uzbek": "mustahkamlangan, qo'llab-quvvatlangan",
+    "hint": "Her courage was bolstered by support.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "take up the struggle",
+    "uzbek": "kurashni davom ettirmoq",
+    "hint": "She decided to take up the struggle again.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "unsteadily",
+    "uzbek": "beqaror holda, tebranib",
+    "hint": "He walked unsteadily after the fall.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "marine",
+    "uzbek": "dengizga oid",
+    "hint": "It was the worst marine disaster in history.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "routine",
+    "uzbek": "mashq tartibi, dastur",
+    "hint": "The gymnast performed a difficult routine.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "beckoned",
+    "uzbek": "imo qildi, chaqirdi",
+    "hint": "She beckoned her friend to come closer.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "pioneer",
+    "uzbek": "kashshof, yo'l boshlovchi",
+    "hint": "He was a pioneer in modern medicine.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "precedent",
+    "uzbek": "avvalgi o'xshash holat, namuna",
+    "hint": "There is no precedent for this situation.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "leaped",
+    "uzbek": "sakrab chiqdi",
+    "hint": "She leaped onto the stage.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "prolonged",
+    "uzbek": "uzoq davom etgan",
+    "hint": "A prolonged illness weakened him.",
+    "category": "ELS 84-98 (16-30)"
+  },
+  {
+    "english": "a slack season",
+    "uzbek": "sust (ishsiz) mavsum",
+    "hint": "Business is slow during the slack season.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "spell (the difference)",
+    "uzbek": "farqni bildirmoq, hal qiluvchi bo'lmoq",
+    "hint": "A good letter can spell the difference between success and failure.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "transition",
+    "uzbek": "o'tish davri",
+    "hint": "It was a transition from sadness to hope.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "fancy (oneself as)",
+    "uzbek": "o'zini ...deb tasavvur qilmoq",
+    "hint": "He fancies himself as a great leader.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "gash",
+    "uzbek": "chuqur yoriq, kesilgan joy",
+    "hint": "There was a large gash in the ship's side.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "armoured",
+    "uzbek": "zirhlangan",
+    "hint": "He wore an armoured suit.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "afloat",
+    "uzbek": "suvda suzib turgan",
+    "hint": "The ship remained afloat for hours.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "peasants",
+    "uzbek": "dehqonlar, kambag'al qishloq aholisi",
+    "hint": "Peasants worked on the land.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "crisis",
+    "uzbek": "inqiroz, og'ir vaziyat",
+    "hint": "The patient was in a medical crisis.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "scornful",
+    "uzbek": "mensimaydigan, nafratli",
+    "hint": "He was scornful of modern life.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "intensity",
+    "uzbek": "kuch, jiddiylik darajasi",
+    "hint": "The intensity of her plea moved everyone.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "cracking",
+    "uzbek": "yorilish",
+    "hint": "The road survived without cracking.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "moaning",
+    "uzbek": "ingrayotgan (shamol ovozi)",
+    "hint": "The wind was moaning outside.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "drained",
+    "uzbek": "suv oqib ketadigan qilib qilingan",
+    "hint": "The field was well drained after rain.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "gloom",
+    "uzbek": "tushkunlik, umidsizlik",
+    "hint": "There was a sense of gloom in the room.",
+    "category": "ELS 84-98 (31-45)"
+  },
+  {
+    "english": "raised",
+    "uzbek": "ko'tarilgan, oshirilgan",
+    "hint": "Her blood pressure was raised.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "charger",
+    "uzbek": "jangovar ot",
+    "hint": "The knight rode his charger.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "hanging in the balance",
+    "uzbek": "noma'lum holatda, hal bo'lmagan",
+    "hint": "His life was hanging in the balance.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "volumes",
+    "uzbek": "jildlar, kitoblar",
+    "hint": "Scholars have written many volumes on this.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "casualties",
+    "uzbek": "qurbonlar, halok bo'lganlar",
+    "hint": "There were many casualties in the disaster.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "helm",
+    "uzbek": "rul (kemaning)",
+    "hint": "The helm was turned too late.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "ominous",
+    "uzbek": "xavf tug'diradigan, yomon alomat",
+    "hint": "They saw an ominous shape in the dark.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "took refuge",
+    "uzbek": "boshpana topdi",
+    "hint": "They took refuge under the gateway.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "spawned",
+    "uzbek": "keltirib chiqardi, paydo qildi",
+    "hint": "The idea spawned many new theories.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "digestion",
+    "uzbek": "hazm qilish",
+    "hint": "Stress can slow down digestion.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "replace",
+    "uzbek": "o'rnini bosmoq",
+    "hint": "Technology may replace old methods.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "head-on",
+    "uzbek": "to'g'ridan-to'g'ri, yuzma-yuz",
+    "hint": "The ship nearly hit the iceberg head-on.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "ailments",
+    "uzbek": "kasalliklar, noxushliklar",
+    "hint": "He suffers from several ailments.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "obeisance",
+    "uzbek": "ta'zim, hurmat ko'rsatish",
+    "hint": "Doctors make obeisance to the will to live.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "genuine",
+    "uzbek": "haqiqiy, chin",
+    "hint": "She felt genuine relief.",
+    "category": "ELS 84-98 (46-60)"
+  },
+  {
+    "english": "trigger",
+    "uzbek": "keltirib chiqarmoq",
+    "hint": "Stress can trigger headaches.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "cinders",
+    "uzbek": "ko'mir qoldiqlari",
+    "hint": "The path was covered with cinders.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "pour forth",
+    "uzbek": "to'kib tashlamoq (his-tuyg'ularni)",
+    "hint": "She let her emotions pour forth.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "bow",
+    "uzbek": "kemaning old qismi",
+    "hint": "Water poured into the bow of the ship.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "knight",
+    "uzbek": "ritsar",
+    "hint": "The knight rode into battle.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "breakdown",
+    "uzbek": "asabiy inqiroz, buzilish",
+    "hint": "He suffered a nervous breakdown.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "getting a bad press",
+    "uzbek": "yomon baholanmoq, tanqid qilinmoq",
+    "hint": "The new policy is getting a bad press.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "rigid",
+    "uzbek": "qattiq, moslashmaydigan",
+    "hint": "He had a rigid attitude.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "exhilaration",
+    "uzbek": "hayajon, zavqlanish",
+    "hint": "She felt pure exhilaration on the ride.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "interdependent",
+    "uzbek": "bir-biriga bog'liq",
+    "hint": "Nations are becoming more interdependent.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "gateway",
+    "uzbek": "darvoza, kirish joyi",
+    "hint": "They sheltered under the gateway.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "dead ahead",
+    "uzbek": "to'g'ri old tomonda",
+    "hint": "The iceberg was dead ahead.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "brutalized",
+    "uzbek": "shafqatsizlarcha muomala qilingan",
+    "hint": "Slaves were brutalized in ancient times.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "score",
+    "uzbek": "ball, natija",
+    "hint": "She got a perfect score.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "hovering",
+    "uzbek": "muallaq holatda turish",
+    "hint": "She was hovering between life and death.",
+    "category": "ELS 84-98 (61-75)"
+  },
+  {
+    "english": "reasoned",
+    "uzbek": "fikr yuritdi, xulosa chiqardi",
+    "hint": "Experts reasoned that the risk was low.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "gust",
+    "uzbek": "shamol zarbasi",
+    "hint": "A sudden gust knocked the tree down.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "floating",
+    "uzbek": "suzib yurish, havoda muallaq turish",
+    "hint": "She felt as if she were floating.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "grabbed",
+    "uzbek": "ushlab oldi",
+    "hint": "She grabbed the bar tightly.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "medieval",
+    "uzbek": "o'rta asrlarga oid",
+    "hint": "This castle is a medieval building.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "tight",
+    "uzbek": "taranglashgan",
+    "hint": "Her muscles felt tight with stress.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "dry",
+    "uzbek": "quruq, his-tuyg'usiz",
+    "hint": "His voice sounded dry and cold.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "dismount",
+    "uzbek": "sakrab tushish (gimnastikada)",
+    "hint": "Her dismount was perfect.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "twilight",
+    "uzbek": "alacakaranlik, oraliq holat",
+    "hint": "She was in the twilight of her illness.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "scholar",
+    "uzbek": "olim, bilimdon",
+    "hint": "The scholar studied ancient history.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "impulse",
+    "uzbek": "ichki turtki, istak",
+    "hint": "She resisted the impulse to cry.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "graded",
+    "uzbek": "tekislangan (yer haqida)",
+    "hint": "The land was properly graded.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "burst on the scene",
+    "uzbek": "keskin paydo bo'lmoq",
+    "hint": "The young singer burst on the scene overnight.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "issue",
+    "uzbek": "muammo, masala",
+    "hint": "This is an important issue to discuss.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "debate",
+    "uzbek": "bahs, munozara",
+    "hint": "There was a long debate on the topic.",
+    "category": "ELS 84-98 (76-90)"
+  },
+  {
+    "english": "dazzling",
+    "uzbek": "ko'z qamashtiruvchi, ajoyib",
+    "hint": "It was a dazzling performance.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "supplement",
+    "uzbek": "to'ldirmoq, qo'shimcha qilmoq",
+    "hint": "New resources can supplement the old ones.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "victories",
+    "uzbek": "g'alabalar",
+    "hint": "The team celebrated their victories.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "driveway",
+    "uzbek": "uy oldi yo'lkasi",
+    "hint": "The car was parked in the driveway.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "handlebars",
+    "uzbek": "velosiped ruli",
+    "hint": "She held tightly onto the handlebars.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "starving",
+    "uzbek": "ochlikdan qiynalayotgan",
+    "hint": "The starving villagers needed food.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "icy depths",
+    "uzbek": "muzli chuqurliklar",
+    "hint": "The ship sank into the icy depths.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "instinctual",
+    "uzbek": "tabiiy, ichki tuyg'uga asoslangan",
+    "hint": "Fear is an instinctual reaction.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "weeping",
+    "uzbek": "yig'lash",
+    "hint": "Weeping can relieve stress.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "aspect",
+    "uzbek": "jihat, tomon",
+    "hint": "This is one aspect of the problem.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "struck",
+    "uzbek": "urildi, to'qnashdi",
+    "hint": "The ship struck an iceberg.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "reach (someone)",
+    "uzbek": "yetib bormoq (so'zlar haqida)",
+    "hint": "Her words finally reached him.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "reversal",
+    "uzbek": "teskari o'zgarish",
+    "hint": "It was a complete reversal of the situation.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "crippled",
+    "uzbek": "shikastlangan, ishdan chiqqan",
+    "hint": "The ship was badly crippled.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "elation",
+    "uzbek": "cheksiz quvonch",
+    "hint": "Her voice was filled with elation.",
+    "category": "ELS 84-98 (91-105)"
+  },
+  {
+    "english": "combatting",
+    "uzbek": "kurashmoq, qarshi turmoq",
+    "hint": "She was combatting a serious illness.",
+    "category": "ELS 84-98 (106-109)"
+  },
+  {
+    "english": "slavery",
+    "uzbek": "qullik",
+    "hint": "Slavery was common in ancient societies.",
+    "category": "ELS 84-98 (106-109)"
+  },
+  {
+    "english": "insured",
+    "uzbek": "sug'urtalangan",
+    "hint": "The ship was insured against accidents.",
+    "category": "ELS 84-98 (106-109)"
+  },
+  {
+    "english": "ignorance",
+    "uzbek": "bilimsizlik, johillik",
+    "hint": "Ignorance can be dangerous.",
+    "category": "ELS 84-98 (106-109)"
+  }
+]
