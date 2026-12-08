@@ -1,0 +1,440 @@
+[
+  {
+    "english": "rise",
+    "uzbek": "ko'tarilmoq",
+    "hint": "Prices began to rise last month.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "go up",
+    "uzbek": "oshmoq",
+    "hint": "The temperature went up quickly.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "improve",
+    "uzbek": "yaxshilanmoq",
+    "hint": "Sales figures improved steadily.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "pick up",
+    "uzbek": "yaxshilanib bormoq, jonlanmoq",
+    "hint": "Business picked up after the holiday.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "climb",
+    "uzbek": "ko'tarilib bormoq",
+    "hint": "The share price climbed all week.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "increase",
+    "uzbek": "oshmoq, ko'paymoq",
+    "hint": "Demand increased sharply.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "surge",
+    "uzbek": "keskin ko'tarilmoq",
+    "hint": "Sales surged before Christmas.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "boom",
+    "uzbek": "gurkirab o'smoq",
+    "hint": "The housing market boomed in 2006.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "soar",
+    "uzbek": "keskin yuqoriga ko'tarilmoq",
+    "hint": "Oil prices soared overnight.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "rocket",
+    "uzbek": "juda tez ko'tarilmoq",
+    "hint": "The company's profits rocketed.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "leap",
+    "uzbek": "sakrab o'smoq",
+    "hint": "Visitor numbers leapt in July.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "decline",
+    "uzbek": "kamaymoq, pasaymoq",
+    "hint": "Birth rates have declined for years.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "go down",
+    "uzbek": "pasaymoq",
+    "hint": "Prices went down after the sale.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "drop",
+    "uzbek": "keskin tushib ketmoq",
+    "hint": "Temperatures dropped overnight.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "fall back",
+    "uzbek": "orqaga qaytmoq, pasaymoq",
+    "hint": "Sales fell back after the holiday season.",
+    "category": "IELTS Trend Language (1-15)"
+  },
+  {
+    "english": "decrease",
+    "uzbek": "kamaymoq",
+    "hint": "The population decreased slightly.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "reduce",
+    "uzbek": "kamaytirmoq",
+    "hint": "They reduced their spending.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "slump",
+    "uzbek": "keskin tushib ketmoq (bozor)",
+    "hint": "The market slumped in October.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "dive",
+    "uzbek": "keskin pasaymoq",
+    "hint": "Shares dived after the announcement.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "plummet",
+    "uzbek": "keskin qulab tushmoq",
+    "hint": "The currency plummeted in value.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "plunge",
+    "uzbek": "keskin tushib ketmoq",
+    "hint": "Temperatures plunged below zero.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "fluctuate",
+    "uzbek": "o'zgarib turmoq, tebranmoq",
+    "hint": "Prices fluctuate throughout the year.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "oscillate",
+    "uzbek": "tebranib turmoq",
+    "hint": "Opinions oscillated between hope and doubt.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "be erratic",
+    "uzbek": "beqaror bo'lmoq",
+    "hint": "The results were quite erratic.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "vacillate",
+    "uzbek": "ikkilanib turmoq, tebranmoq",
+    "hint": "The figures vacillated from week to week.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "be unpredictable",
+    "uzbek": "oldindan aytib bo'lmaydigan bo'lmoq",
+    "hint": "The weather was completely unpredictable.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "stay static",
+    "uzbek": "o'zgarmay turmoq",
+    "hint": "Wages stayed static for two years.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "level off",
+    "uzbek": "barqarorlashmoq, tekislanmoq",
+    "hint": "Growth levelled off after a few months.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "reach a plateau",
+    "uzbek": "barqaror holatga yetmoq",
+    "hint": "Sales reached a plateau in late 2010.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "stabilize",
+    "uzbek": "barqarorlashmoq",
+    "hint": "The economy began to stabilize.",
+    "category": "IELTS Trend Language (16-30)"
+  },
+  {
+    "english": "hold steady",
+    "uzbek": "barqaror qolmoq",
+    "hint": "Interest rates held steady all year.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "growth",
+    "uzbek": "o'sish",
+    "hint": "Economic growth was strong.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "upsurge",
+    "uzbek": "keskin ko'tarilish",
+    "hint": "There was an upsurge in applications.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "jump",
+    "uzbek": "keskin sakrash",
+    "hint": "There was a sudden jump in prices.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "reduction",
+    "uzbek": "kamayish",
+    "hint": "There was a reduction in costs.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "downturn",
+    "uzbek": "pasayish, tanazzul",
+    "hint": "The downturn affected many businesses.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "oscillation",
+    "uzbek": "tebranish",
+    "hint": "There was constant oscillation in the data.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "fluctuation",
+    "uzbek": "tebranish, o'zgarish",
+    "hint": "There was wild fluctuation in exchange rates.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "vacillation",
+    "uzbek": "ikkilanish",
+    "hint": "There was vacillation in public opinion.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "stability",
+    "uzbek": "barqarorlik",
+    "hint": "The market showed stability for months.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "plateau (n)",
+    "uzbek": "barqaror daraja",
+    "hint": "Sales reached a plateau.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "dramatic",
+    "uzbek": "keskin, kuchli",
+    "hint": "There was a dramatic increase in sales.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "steep",
+    "uzbek": "keskin (grafikda)",
+    "hint": "There was a steep rise in prices.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "sharp",
+    "uzbek": "keskin",
+    "hint": "There was a sharp fall in attendance.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "significant",
+    "uzbek": "sezilarli",
+    "hint": "There was a significant improvement.",
+    "category": "IELTS Trend Language (31-45)"
+  },
+  {
+    "english": "marked",
+    "uzbek": "sezilarli, aniq",
+    "hint": "There was a marked difference between the two years.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "remarkable",
+    "uzbek": "ajoyib, diqqatga sazovor",
+    "hint": "It was a remarkable rise in profits.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "exponential",
+    "uzbek": "geometrik progressiyada o'suvchi",
+    "hint": "The growth was exponential.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "moderate",
+    "uzbek": "o'rtacha",
+    "hint": "There was a moderate increase.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "steady",
+    "uzbek": "barqaror, bir tekis",
+    "hint": "There was a steady rise over the decade.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "progressive",
+    "uzbek": "izchil, bosqichma-bosqich",
+    "hint": "There was a progressive decline.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "constant",
+    "uzbek": "doimiy, o'zgarmas",
+    "hint": "There was a constant increase in demand.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "gradual",
+    "uzbek": "asta-sekin",
+    "hint": "There was a gradual improvement.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "slight",
+    "uzbek": "ozgina, sezilmas",
+    "hint": "There was a slight fall in prices.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "insignificant",
+    "uzbek": "ahamiyatsiz",
+    "hint": "The change was insignificant.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "negligible",
+    "uzbek": "e'tiborga olinmaydigan darajada kichik",
+    "hint": "The difference was negligible.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "marginal",
+    "uzbek": "juda kichik, chekka",
+    "hint": "There was a marginal rise in sales.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "minimal",
+    "uzbek": "minimal, eng kam",
+    "hint": "The impact was minimal.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "dramatically",
+    "uzbek": "keskin ravishda",
+    "hint": "Profits rose dramatically.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "sharply",
+    "uzbek": "keskin tarzda",
+    "hint": "Prices fell sharply.",
+    "category": "IELTS Trend Language (46-60)"
+  },
+  {
+    "english": "significantly",
+    "uzbek": "sezilarli darajada",
+    "hint": "Sales increased significantly.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "markedly",
+    "uzbek": "sezilarli tarzda",
+    "hint": "Attitudes changed markedly.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "radically",
+    "uzbek": "tubdan, keskin",
+    "hint": "The plan was radically changed.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "suddenly",
+    "uzbek": "to'satdan",
+    "hint": "The price dropped suddenly.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "steadily",
+    "uzbek": "barqaror tarzda",
+    "hint": "The number grew steadily.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "progressively",
+    "uzbek": "bosqichma-bosqich",
+    "hint": "Costs increased progressively.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "gradually",
+    "uzbek": "asta-sekin",
+    "hint": "The economy improved gradually.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "insignificantly",
+    "uzbek": "ahamiyatsiz darajada",
+    "hint": "The figure changed insignificantly.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "negligibly",
+    "uzbek": "deyarli sezilmas darajada",
+    "hint": "Prices rose negligibly.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "marginally",
+    "uzbek": "ozgina, biroz",
+    "hint": "The cost was marginally higher.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "minimally",
+    "uzbek": "minimal darajada",
+    "hint": "Sales were affected minimally.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "somewhat",
+    "uzbek": "birmuncha",
+    "hint": "The results were somewhat better.",
+    "category": "IELTS Trend Language (61-73)"
+  },
+  {
+    "english": "rather",
+    "uzbek": "ancha, birmuncha",
+    "hint": "The increase was rather small.",
+    "category": "IELTS Trend Language (61-73)"
+  }
+]
