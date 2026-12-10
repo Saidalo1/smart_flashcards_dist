@@ -1,0 +1,326 @@
+[
+  {
+    "english": "Educational [adj]",
+    "uzbek": "teaching you something",
+    "hint": "Giving knowledge or information. Ex: Watching television can be very educational.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Academic [adj]",
+    "uzbek": "related to study & school",
+    "hint": "Relating to education, schools and universities. Ex: He's bright, but not very academic.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Learning atmosphere [n]",
+    "uzbek": "the mood in a class",
+    "hint": "The feeling in a class that affects students. Ex: Games offer a relaxing learning atmosphere.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Extra-curricular activities [n]",
+    "uzbek": "activities outside classes",
+    "hint": "Activities not part of the regular course. Ex: We have extra-curricular activities after school.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Lecturer [n]",
+    "uzbek": "a university teacher",
+    "hint": "A person who gives lectures at a college or university. Ex: The lecturer illustrated his point with a diagram.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Academic subject [n]",
+    "uzbek": "a school subject",
+    "hint": "A subject relating to education, like history. Ex: History is an academic subject.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Do badly in an exam [v]",
+    "uzbek": "to get a poor result",
+    "hint": "To fail or score low in a test. Ex: She's never done badly in an exam.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Transcript [n]",
+    "uzbek": "a record of grades",
+    "hint": "An official record of a student's marks. Ex: Each applicant must submit his transcript.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Internship [n]",
+    "uzbek": "a trainee job",
+    "hint": "A temporary job to gain work experience. Ex: Jane has a summer internship at a TV station.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Social and cultural life [n]",
+    "uzbek": "a people's way of life",
+    "hint": "Customs and traditions of a society. Ex: The coffee ceremony is part of their social and cultural life.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Tuition fees [n]",
+    "uzbek": "money for education",
+    "hint": "The money you pay to study. Ex: Tuition fees have risen sharply.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Scholarship [n]",
+    "uzbek": "money to study",
+    "hint": "Financial support given to a student. Ex: She won a scholarship to study at Harvard.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Admission [n]",
+    "uzbek": "being let in",
+    "hint": "Being accepted into a place or organization. Ex: Many students qualify for admission this year.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Grant [n]",
+    "uzbek": "money given for a purpose",
+    "hint": "A sum of money given for study or research. Ex: The college awarded him a grant of $50,000.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Learning environment [n]",
+    "uzbek": "conditions for learning",
+    "hint": "All the conditions in which learning happens. Ex: My school is the perfect learning environment.",
+    "category": "Education & Student's Life (1-15)"
+  },
+  {
+    "english": "Study abroad [v]",
+    "uzbek": "to study in another country",
+    "hint": "To go to a foreign country to study. Ex: I am going to study abroad next year.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Gap year [n]",
+    "uzbek": "a year off before university",
+    "hint": "A year between school and university, to work or travel. Ex: She took a gap year and travelled.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Gossip [v]",
+    "uzbek": "to chat about others",
+    "hint": "To have a casual conversation about people. Ex: I like a good gossip now and then.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Bookworm [n]",
+    "uzbek": "a keen reader",
+    "hint": "Someone who spends a lot of time reading. Ex: My brother is a bookworm.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Distance learning [n]",
+    "uzbek": "studying online / remotely",
+    "hint": "Learning online or by mail, not in class. Ex: Many students study online thanks to distance learning.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Enroll in [v]",
+    "uzbek": "to join a course",
+    "hint": "To officially register for a course or group. Ex: Mary enrolled in a painting class.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Play truant / skive off [v]",
+    "uzbek": "to skip school",
+    "hint": "To stay away from school without permission. Ex: Youngsters began to play truant from school.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Absent [adj]",
+    "uzbek": "not present",
+    "hint": "Not there when you are expected to be. Ex: He is often absent from school.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Sit an exam [v]",
+    "uzbek": "to take a test",
+    "hint": "To do an exam. Ex: I have to sit an exam next week.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Enforcement [n]",
+    "uzbek": "making people obey",
+    "hint": "Making people follow a law or rule. Ex: The enforcement of environmental laws is difficult.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Retake a course [v]",
+    "uzbek": "to do a course again",
+    "hint": "To repeat a course after failing. Ex: May I retake a course for a higher grade?",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "At a leisurely pace [expr]",
+    "uzbek": "slowly, unhurried",
+    "hint": "At a relaxed, slow speed. Ex: We strolled along at a leisurely pace.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "A formal examination [n]",
+    "uzbek": "a strict official test",
+    "hint": "A test under strict, controlled conditions. Ex: She took a formal examination before graduating.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Drop out of college [v]",
+    "uzbek": "to quit college",
+    "hint": "To leave college before finishing. Ex: He dropped out of college after one year.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Preschooler [n]",
+    "uzbek": "a child before school",
+    "hint": "A child too young for school. Ex: When I was a preschooler, I had a dentist named Dr. Williams.",
+    "category": "Education & Student's Life (16-30)"
+  },
+  {
+    "english": "Vocational school [n]",
+    "uzbek": "a job-skills school",
+    "hint": "A school teaching skills for a job. Ex: A vocational school is more career-focused.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Productive [adj]",
+    "uzbek": "achieving a lot",
+    "hint": "Producing good results. Ex: Our last meeting was very productive.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Primary school [n]",
+    "uzbek": "school for young kids",
+    "hint": "A school for children aged 5 to 11. Ex: My sister is a primary school teacher.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Secondary school [n]",
+    "uzbek": "school for teens",
+    "hint": "A school for children aged 11 to 18. Ex: She taught history at a secondary school.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Postgraduate school [n]",
+    "uzbek": "school after a degree",
+    "hint": "A school giving advanced degrees. Ex: She earned a Master's in postgraduate school.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Attentive [adj]",
+    "uzbek": "paying close attention",
+    "hint": "Listening or watching carefully. Ex: He is an attentive student.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Linguistic ability [n]",
+    "uzbek": "skill with languages",
+    "hint": "The ability to learn languages. Ex: Her linguistic ability served her well.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Master a language [v]",
+    "uzbek": "to learn it fully",
+    "hint": "To learn a language completely. Ex: To master a language, listen, read, speak and write.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Speak fluently [v]",
+    "uzbek": "to speak smoothly",
+    "hint": "To speak easily and quickly. Ex: The students were trained to speak fluently.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Transmission of knowledge [n]",
+    "uzbek": "passing on knowledge",
+    "hint": "Passing knowledge from one person to another. Ex: Universities are involved in the transmission of knowledge.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Intensive [adj]",
+    "uzbek": "a lot in a short time",
+    "hint": "Involving much work in a short period. Ex: This is an intensive course in business writing.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Pay attention to [v]",
+    "uzbek": "to focus on carefully",
+    "hint": "To watch, listen or think carefully. Ex: He didn't pay attention to details.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Focus on [v]",
+    "uzbek": "to concentrate on one thing",
+    "hint": "To put most of your attention on one thing. Ex: He focused on his studies.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Background [n]",
+    "uzbek": "a person's family & history",
+    "hint": "Details of someone's family, education and career. Ex: Poverty can affect anyone, regardless of background.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Progress rapidly [v]",
+    "uzbek": "to improve fast",
+    "hint": "To develop very quickly. Ex: Julia progresses rapidly in her music lessons.",
+    "category": "Education & Student's Life (31-45)"
+  },
+  {
+    "english": "Adapt [v]",
+    "uzbek": "to adjust to change",
+    "hint": "To change to fit a new situation. Ex: Tom soon adapted to school life.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Interactive [adj]",
+    "uzbek": "acting with each other",
+    "hint": "Involving people working together. Ex: The class was very interactive.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Face-to-face learning [n]",
+    "uzbek": "learning in person",
+    "hint": "Studying with the teacher and students in the room. Ex: Face-to-face learning benefits the learner most.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Give feedback [v]",
+    "uzbek": "to give comments",
+    "hint": "To comment on how well someone did. Ex: The professor gave feedback to his students.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Interactive learning [n]",
+    "uzbek": "learning by taking part",
+    "hint": "A method where students take part, not just listen. Ex: Interactive learning is a hands-on approach.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Higher education [n]",
+    "uzbek": "university-level study",
+    "hint": "Education after high school. Ex: Some prefer work rather than higher education.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "A vocational course [n]",
+    "uzbek": "a job-skills course",
+    "hint": "A course teaching skills for a job. Ex: Peter chose a vocational course.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Disrupt lessons [v]",
+    "uzbek": "to interrupt a class",
+    "hint": "To disturb a lesson. Ex: Pupils sometimes disrupt lessons.",
+    "category": "Education & Student's Life (46-54)"
+  },
+  {
+    "english": "Mandatory [adj]",
+    "uzbek": "required, compulsory",
+    "hint": "Something you must do. Ex: It is mandatory that all students take two years of English.",
+    "category": "Education & Student's Life (46-54)"
+  }
+]
