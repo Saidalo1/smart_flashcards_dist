@@ -567,6 +567,13 @@
           "name": "Education & Student's Life",
           "words": 54,
           "version": "d8b8c753"
+        },
+        {
+          "id": "education-students-life-part-2",
+          "name": "Education & Student's Life (Part 2)",
+          "words": 58,
+          "version": "81178359",
+          "added": "2026-12-12"
         }
       ]
     },
