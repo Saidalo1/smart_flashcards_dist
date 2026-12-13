@@ -574,6 +574,13 @@
           "words": 58,
           "version": "81178359",
           "added": "2026-12-12"
+        },
+        {
+          "id": "work-employment",
+          "name": "Work & Employment",
+          "words": 62,
+          "version": "e9c35fa3",
+          "added": "2026-12-13"
         }
       ]
     },
