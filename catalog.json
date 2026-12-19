@@ -588,6 +588,13 @@
           "words": 80,
           "version": "ff45e99a",
           "added": "2026-12-13"
+        },
+        {
+          "id": "work-employment-part-2",
+          "name": "Work & Employment (Part 2)",
+          "words": 52,
+          "version": "e1215b13",
+          "added": "2026-12-19"
         }
       ]
     },
