@@ -3,312 +3,364 @@
     "english": "Job satisfaction [n]",
     "uzbek": "enjoyment from your job",
     "hint": "A feeling of enjoyment and fulfillment derived from your job. Ex: When he chooses a career, job satisfaction is always the most important factor.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "ishdan qoniqish hissi"
   },
   {
     "english": "Employee [n]",
     "uzbek": "a paid worker",
     "hint": "A person who is paid to work for another person or organization. Ex: Each employee was given a bonus.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "xodim, ishchi"
   },
   {
     "english": "Be occupied with [adj]",
     "uzbek": "to be busy with",
     "hint": "Busy doing or thinking about something. Ex: He was fully occupied with driving.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "bilan band bo'lmoq"
   },
   {
     "english": "Works of craftsmanship [n]",
     "uzbek": "skilled handmade objects",
     "hint": "Objects made by people who are very skilled at making things by hand. Ex: The museums of every city are full of beautiful works of craftsmanship.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "hunarmandchilik namunalari"
   },
   {
     "english": "Work / perform miracles [v]",
     "uzbek": "to achieve amazing results",
     "hint": "To achieve extraordinary or remarkably good results. Ex: His exercise program has worked miracles for him.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "mo''jiza yaratmoq"
   },
   {
     "english": "White-collar [adj]",
     "uzbek": "office-based work",
     "hint": "Relating to work done in an office rather than in a factory. Ex: White-collar workers now work longer hours.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "ofis xodimlariga oid"
   },
   {
     "english": "The world of work [n]",
     "uzbek": "the job market",
     "hint": "The job market, types of work, and opportunities for employment. Ex: Certain qualities are important to succeed in the world of work.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "mehnat bozori, ish dunyosi"
   },
   {
     "english": "Make an honest living [v]",
     "uzbek": "earn money honestly",
     "hint": "To earn money fairly through hard, lawful work. Ex: She makes an honest living by working at the bakery during the week.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "halol mehnat bilan kun ko'rmoq"
   },
   {
     "english": "Make ends meet [v]",
     "uzbek": "afford basic needs",
     "hint": "To earn just enough money to pay for necessities without debt. Ex: Many students have a difficult time trying to make ends meet.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "uchma-uch kun kechirmoq"
   },
   {
     "english": "Cope with [v]",
     "uzbek": "handle something hard",
     "hint": "To deal successfully with a difficult situation or task. Ex: After the divorce, she had to cope with a full-time job and raising two kids.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "uddasidan chiqmoq, yengmoq"
   },
   {
     "english": "Devote to [v]",
     "uzbek": "give time or effort",
     "hint": "To give a large amount of time, energy, or attention to something. Ex: She devotes too much time to her job.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "vaqt/kuch bag'ishlamoq"
   },
   {
     "english": "Huge challenge [n]",
     "uzbek": "a very hard task",
     "hint": "A very big, tough, or demanding difficulty to overcome. Ex: Raising children could be a huge challenge for older parents.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "katta qiyinchilik / sinov"
   },
   {
     "english": "Future workforce [n]",
     "uzbek": "workers of the future",
     "hint": "People who will make up the working population in the future. Ex: The future workforce will face new challenges that they never experienced before.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "kelajak ishchi kuchi"
   },
   {
     "english": "Job-hunting [n]",
     "uzbek": "looking for a job",
     "hint": "The act of searching or applying for employment (also job seeking). Ex: Tom wants to go job-hunting.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "ish izlash"
   },
   {
     "english": "Workload [n]",
     "uzbek": "amount of work assigned",
     "hint": "The amount of work that has to be done by a person in a period of time. Ex: Tom's struggling to cope with the heavy workload.",
-    "category": "Work & Employment (Part 2) (1-15)"
+    "category": "Work & Employment (Part 2) (1-15)",
+    "uz_meaning": "ish hajmi, yuklama"
   },
   {
     "english": "Job share [v]",
     "uzbek": "split one full-time job",
     "hint": "To share the responsibilities and pay of a single full-time job between two people. Ex: They both want to job share.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "bir ish o'rnini bo'lishib ishlamoq"
   },
   {
     "english": "Flexible working hours [n]",
     "uzbek": "adjustable work schedule",
     "hint": "A schedule allowing employees to change work hours by agreement. Ex: Most employees would prefer more flexible working hours.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "moslashuvchan ish jadvali"
   },
   {
     "english": "Sweated labour [n]",
     "uzbek": "harsh low-paid work",
     "hint": "Hard work done for long hours and low wages in poor conditions. Ex: The mill owners used sweated labour to earn fortunes.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "og'ir va kam haq to'lanadigan mehnat"
   },
   {
     "english": "Guest workers [n]",
     "uzbek": "temporary foreign workers",
     "hint": "Workers from abroad permitted to live and work temporarily in a country. Ex: Germany is accustomed to receiving visitors and guest workers.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "mehnat muhojirlari"
   },
   {
     "english": "Dead-end job [n]",
     "uzbek": "job with no promotion",
     "hint": "A job that offers no prospects of promotion or career growth. Ex: She was stuck in a dead-end job for nearly 6 years.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "istiqbolsiz ish"
   },
   {
     "english": "Make a living [v]",
     "uzbek": "earn money to live",
     "hint": "To earn enough money to pay for food, housing, and daily needs. Ex: She made a living by working as a cook.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "kun ko'rish uchun pul topmoq"
   },
   {
     "english": "Life skills [n]",
     "uzbek": "everyday practical skills",
     "hint": "Skills that are necessary, useful, or important in everyday life. Ex: Teamwork and problem-solving are life skills.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "hayotiy ko'nikmalar"
   },
   {
     "english": "Transferable skills [n]",
     "uzbek": "skills useful across jobs",
     "hint": "Skills that can be applied across different jobs or situations. Ex: Transferable skills are the key to professional success.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "boshqa sohalarda ham asqotadigan ko'nikmalar"
   },
   {
     "english": "Level of competition [n]",
     "uzbek": "degree of rivalry",
     "hint": "The extent or intensity of competition in a field or group. Ex: The level of competition in this class is getting more intense.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "raqobat darajasi"
   },
   {
     "english": "Paperwork [n]",
     "uzbek": "routine office writing",
     "hint": "Clerical work involving reports, records, forms, and letters. Ex: She sat down again and buried herself in paperwork.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "qog'ozbozlik, hujjat ishlari"
   },
   {
     "english": "Work experience [n]",
     "uzbek": "past job background",
     "hint": "Experience and skills gained while working in a specific field. Ex: His work experience is limited.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "ish tajribasi"
   },
   {
     "english": "Career woman [n]",
     "uzbek": "job-focused woman",
     "hint": "A woman who considers her profession very important in her life. Ex: She is an ambitious career woman.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "ishbilarmon ayol"
   },
   {
     "english": "Colleague [n]",
     "uzbek": "a coworker",
     "hint": "A fellow employee who works in the same organization or profession. Ex: She was recommended for the post by a colleague.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "hamkasb"
   },
   {
     "english": "Client [n]",
     "uzbek": "a service customer",
     "hint": "Someone using the services of a professional person or organization. Ex: The client asked us to begin this project.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "mijoz"
   },
   {
     "english": "Retire [v]",
     "uzbek": "stop working permanently",
     "hint": "To leave one's job and cease working due to age or ill health. Ex: He will retire from the army next year.",
-    "category": "Work & Employment (Part 2) (16-30)"
+    "category": "Work & Employment (Part 2) (16-30)",
+    "uz_meaning": "nafaqaga chiqmoq"
   },
   {
     "english": "Trainee [n]",
     "uzbek": "a person in training",
     "hint": "Someone learning and practicing the skills of a particular job. Ex: He joined the company as a graduate trainee.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "stajyor, shogird"
   },
   {
     "english": "Training course [n]",
     "uzbek": "job instruction classes",
     "hint": "A course providing practical training in a particular field. Ex: It was a great training course on Microsoft Excel.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "o'quv / malaka oshirish kursi"
   },
   {
     "english": "Freelance [adj]",
     "uzbek": "self-employed per project",
     "hint": "Working for different companies at different times rather than one employer. Ex: Most of the journalists I know work freelance.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "erkin yollanma (frilanser)"
   },
   {
     "english": "Well-paid [adj]",
     "uzbek": "earning high pay",
     "hint": "Earning or receiving a good amount of money for work. Ex: I have an interesting, well-paid job with opportunities to travel.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "yaxshi haq to'lanadigan"
   },
   {
     "english": "Pay rise [n]",
     "uzbek": "a salary increase",
     "hint": "An increase in the salary you receive for your job. Ex: He is expecting to be given a pay rise next month.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "maosh oshishi"
   },
   {
     "english": "Sick pay [n]",
     "uzbek": "paid medical leave",
     "hint": "Money paid by an employer when a worker is ill and cannot work. Ex: How much sick pay do employees receive?",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "kasallik ta'tili to'lovi"
   },
   {
     "english": "Working environment [n]",
     "uzbek": "place where work happens",
     "hint": "The physical and social location where a work task is completed. Ex: He has a stressful job in a bad working environment.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "ishlash muhiti"
   },
   {
     "english": "Dream job [n]",
     "uzbek": "ideal loved job",
     "hint": "A job that you would love most to do. Ex: His dream job is to be a pilot.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "orzu qilingan ish"
   },
   {
     "english": "Prospects [n]",
     "uzbek": "chances of future success",
     "hint": "The possibility or likelihood that something good will happen in the future. Ex: It's a great career with good promotion prospects.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "istiqbol, kelajak imkoniyatlari"
   },
   {
     "english": "Engaging [adj]",
     "uzbek": "interesting and charming",
     "hint": "Attractive, pleasant, and holding people's attention. Ex: The seminar was very engaging.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "qiziqarli, o'ziga tortuvchi"
   },
   {
     "english": "Daily routine [n]",
     "uzbek": "usual daily schedule",
     "hint": "The regular set of activities you do each day at set times. Ex: My mother is getting tired of her daily routine.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "kunlik tartib"
   },
   {
     "english": "Be in charge of [v]",
     "uzbek": "have control over",
     "hint": "To have control over or responsibility for someone or something. Ex: The teacher is in charge of the class.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "mas'ul bo'lmoq, boshqarmoq"
   },
   {
     "english": "Job opportunity [n]",
     "uzbek": "a chance of employment",
     "hint": "An opening or chance to get a job. Ex: Don't waste time and miss out on your ideal job opportunity.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "ish imkoniyati"
   },
   {
     "english": "Occupation [n]",
     "uzbek": "a person's regular job",
     "hint": "A person's job or regular line of work. Ex: Her occupation is a teacher.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "kasb, mashg'ulot"
   },
   {
     "english": "Profession [n]",
     "uzbek": "a skilled qualified career",
     "hint": "A type of job requiring special training, skills, and qualifications. Ex: Teaching English is his profession.",
-    "category": "Work & Employment (Part 2) (31-45)"
+    "category": "Work & Employment (Part 2) (31-45)",
+    "uz_meaning": "mutaxassislik, kasb"
   },
   {
     "english": "Workplace [n]",
     "uzbek": "place where you work",
     "hint": "A building or room, such as an office or factory, where people work. Ex: Smoking is not permitted in the workplace.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "ish joyi"
   },
   {
     "english": "Salary [n]",
     "uzbek": "fixed monthly pay",
     "hint": "A fixed regular amount of money earned each month from a job. Ex: I'm satisfied with my salary.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "oylik maosh"
   },
   {
     "english": "Unemployed [adj]",
     "uzbek": "without a job",
     "hint": "Not having a paid job. Ex: She's been unemployed for over a year.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "ishsiz"
   },
   {
     "english": "Promotion [n]",
     "uzbek": "a higher job rank",
     "hint": "Moving someone up to a higher-ranking position at work. Ex: He didn't work hard enough for a promotion.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "lavozim ko'tarilishi"
   },
   {
     "english": "Workaholic [n]",
     "uzbek": "a compulsive hard worker",
     "hint": "A person who spends most of their time working and finds it hard to stop. Ex: Mary spends too much time at the office; she's such a workaholic.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "ishqiboz, ishdan bosh ko'tarmaydigan odam"
   },
   {
     "english": "Deal with [v]",
     "uzbek": "act to solve problems",
     "hint": "To take action in order to handle or solve a problem. Ex: We've got bigger problems to deal with.",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "hal qilmoq, shug'ullanmoq"
   },
   {
     "english": "Involve [v]",
     "uzbek": "to include or require",
     "hint": "To contain or require something as a necessary part. Ex: Does your current job involve traveling?",
-    "category": "Work & Employment (Part 2) (46-52)"
+    "category": "Work & Employment (Part 2) (46-52)",
+    "uz_meaning": "o'z ichiga olmoq, talab qilmoq"
   }
 ]

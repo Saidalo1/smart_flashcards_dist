@@ -3,186 +3,217 @@
     "english": "Refresh [v]",
     "uzbek": "make less tired/hot",
     "hint": "To make someone feel less tired, hot, or thirsty. Ex: A glass of orange juice refreshed me after a long walk.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "tetiklashtirmoq, charchoqni olmoq"
   },
   {
     "english": "Energetic [adj]",
     "uzbek": "full of energy",
     "hint": "Having or showing a lot of energy and enthusiasm. Ex: He seemed a dynamic and energetic leader.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "g'ayratli, kuchga to'la"
   },
   {
     "english": "Boost someone's immune system [v]",
     "uzbek": "strengthen body defenses",
     "hint": "To make someone's physical health stronger to fight illness. Ex: A healthy diet of fruit and vegetables, combined with exercise, will help boost your immune system.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "immunitetni kuchaytirmoq"
   },
   {
     "english": "Suffer [v]",
     "uzbek": "feel pain or illness",
     "hint": "To experience physical or mental pain, disease, or sadness. Ex: He is suffering from a headache.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "azob chekmoq, kasallik tortmoq"
   },
   {
     "english": "Ageing [n]",
     "uzbek": "process of growing old",
     "hint": "The natural process of becoming older and less healthy. Ex: Exposure to the sun can accelerate the ageing process.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "qarish jarayoni"
   },
   {
     "english": "Awareness [n]",
     "uzbek": "knowing and understanding",
     "hint": "The state of knowing and understanding that something exists or is happening. Ex: The accident has raised public awareness of the importance of wearing a helmet.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "xabardorlik, anglash"
   },
   {
     "english": "Fit [v]",
     "uzbek": "be the right size",
     "hint": "To be the right shape or size for someone or something. Ex: The suit fits him perfectly.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "mos kelmoq, loyiq kelmoq"
   },
   {
     "english": "Healthy [adj]",
     "uzbek": "good for health",
     "hint": "In good physical condition or good for your health. Ex: He appears to be strong and healthy.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "sog'lom, foydali"
   },
   {
     "english": "Sanitation [n]",
     "uzbek": "clean public hygiene",
     "hint": "Keeping places clean and healthy, especially by removing human waste. Ex: A lack of clean water and sanitation were the main problems.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "sanitariya, tozalikni saqlash"
   },
   {
     "english": "Antioxidant [n]",
     "uzbek": "substance slowing ageing",
     "hint": "A substance that slows down oxidation and the ageing process. Ex: Vitamin C is good to prevent illness because it has antioxidant properties.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "antioksidant (qarishni sekinlashtiruvchi modda)"
   },
   {
     "english": "Respiratory [adj]",
     "uzbek": "relating to breathing",
     "hint": "Relating to or connected with breathing and the lungs. Ex: She suffers from a respiratory disease.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "nafas olishga oid"
   },
   {
     "english": "Detoxify [v]",
     "uzbek": "remove body toxins",
     "hint": "To remove toxic or poisonous substances from the body. Ex: Seaweed baths can help to detoxify the body.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "zaharli moddalardan tozalamoq"
   },
   {
     "english": "Build up [v]",
     "uzbek": "become healthier/stronger",
     "hint": "To make someone or something healthier, stronger, or greater. Ex: After the operation, he ate lots of fruit and vegetables to build up his strength.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "kuchaytirmoq, chiniqtirmoq"
   },
   {
     "english": "Soothe one's soul [v]",
     "uzbek": "make calm and peaceful",
     "hint": "To make someone feel relaxed, comforted, and peaceful inside. Ex: We stopped and let the sight soothe our soul.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "ko'ngilni tinchlantirmoq"
   },
   {
     "english": "Life-threatening [adj]",
     "uzbek": "likely to cause death",
     "hint": "Very dangerous and likely to kill someone. Ex: Her mother has a life-threatening illness.",
-    "category": "Health & Keeping Fit (1-15)"
+    "category": "Health & Keeping Fit (1-15)",
+    "uz_meaning": "hayot uchun xavfli"
   },
   {
     "english": "Fatal [adj]",
     "uzbek": "causing death",
     "hint": "Causing or leading to death. Ex: Hepatitis is a potentially fatal disease.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "halokatli, o'limga olib keluvchi"
   },
   {
     "english": "Immune system [n]",
     "uzbek": "body defense system",
     "hint": "The bodily system that protects the body from infection and disease. Ex: The immune system does a great job of keeping people healthy and preventing infections.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "immunitet tizimi"
   },
   {
     "english": "Look after [v]",
     "uzbek": "to take care of",
     "hint": "To take care of someone or something and keep them safe. Ex: He looked after my dog while I was out.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "parvarish qilmoq, g'amxo'rlik qilmoq"
   },
   {
     "english": "Be detrimental to health [adj]",
     "uzbek": "be harmful to health",
     "hint": "Damaging or harmful to physical or mental health. Ex: Poor eating habits are detrimental to health.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "sog'liq uchun zararli bo'lmoq"
   },
   {
     "english": "Fitness regime [n]",
     "uzbek": "regular exercise routine",
     "hint": "A regular habit or structured plan of physical exercise. Ex: Her doctor has put her on a special fitness regime to help her get back to good health.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "muntazam jismoniy mashq tartibi"
   },
   {
     "english": "Exhausted [adj]",
     "uzbek": "extremely tired",
     "hint": "Completely drained of energy; very tired. Ex: The young boys were totally exhausted after playing football all afternoon.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "holdan toygan, juda charchagan"
   },
   {
     "english": "Remedy [n]",
     "uzbek": "a cure or solution",
     "hint": "A medicine or solution to a particular health problem or difficulty. Ex: She took a herbal remedy for her hay fever.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "davo, dori, chora"
   },
   {
     "english": "Remedy [v]",
     "uzbek": "to fix or improve",
     "hint": "To correct, cure, or improve an undesirable situation. Ex: The loans are provided to remedy the failings of the housing standard.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "tuzatmoq, davolamoq"
   },
   {
     "english": "Seasick [adj]",
     "uzbek": "sick from boat motion",
     "hint": "Feeling nauseous or vomiting due to the movement of a ship or boat. Ex: She felt seasick as the little boat bounced up and down over the waves.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "dengiz kasalligiga chalingan"
   },
   {
     "english": "Take care of [v]",
     "uzbek": "look after carefully",
     "hint": "To treat someone or something carefully so they stay in good condition. Ex: I'll take care of him.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "g'amxo'rlik qilmoq, qaramoq"
   },
   {
     "english": "Relieve pressure on [v]",
     "uzbek": "reduce stress or load",
     "hint": "To remove or reduce pressure, strain, or burden on someone or something. Ex: This will relieve pressure on the trains to some extent.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "bosimni / yukni kamaytirmoq"
   },
   {
     "english": "Pass away [v]",
     "uzbek": "to die politely",
     "hint": "A polite way to say that someone has died. Ex: The old man passed away last night.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "vafot etmoq"
   },
   {
     "english": "Strain [n]",
     "uzbek": "mental pressure or worry",
     "hint": "Mental pressure, stress, or worry caused by a difficult situation. Ex: The repayments for his new car are putting a strain on his finances.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "ruhiy bosim, zo'riqish"
   },
   {
     "english": "Detrimental [adj]",
     "uzbek": "harmful and negative",
     "hint": "Causing harm, damage, or negative effects. Ex: The alcohol in beer is detrimental to your health.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "zararli, salbiy"
   },
   {
     "english": "Adverse [adj]",
     "uzbek": "negative and unfavourable",
     "hint": "Negative, harmful, unfavourable, or unpleasant. Ex: Her headache had an adverse effect on her performance in the exam.",
-    "category": "Health & Keeping Fit (16-30)"
+    "category": "Health & Keeping Fit (16-30)",
+    "uz_meaning": "salbiy, noqulay"
   },
   {
     "english": "Pose potential health risks [v]",
     "uzbek": "bring possible health risks",
     "hint": "To create or present possible dangers to health. Ex: Contaminated drinking water would pose potential health risks.",
-    "category": "Health & Keeping Fit (31-31)"
+    "category": "Health & Keeping Fit (31-31)",
+    "uz_meaning": "sog'liqqa xavf tug'dirmoq"
   }
 ]

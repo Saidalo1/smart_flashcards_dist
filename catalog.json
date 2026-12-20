@@ -566,20 +566,20 @@
           "id": "education-students-life",
           "name": "Education & Student's Life",
           "words": 54,
-          "version": "d8b8c753"
+          "version": "85c2210b"
         },
         {
           "id": "education-students-life-part-2",
           "name": "Education & Student's Life (Part 2)",
           "words": 58,
-          "version": "81178359",
+          "version": "6921a231",
           "added": "2026-12-12"
         },
         {
           "id": "work-employment",
           "name": "Work & Employment",
           "words": 62,
-          "version": "e9c35fa3",
+          "version": "12356106",
           "added": "2026-12-13"
         },
         {
@@ -593,14 +593,14 @@
           "id": "work-employment-part-2",
           "name": "Work & Employment (Part 2)",
           "words": 52,
-          "version": "e1215b13",
+          "version": "a2344899",
           "added": "2026-12-19"
         },
         {
           "id": "health-keeping-fit",
           "name": "Health & Keeping Fit",
           "words": 31,
-          "version": "5cf0f4dc",
+          "version": "4d12e60a",
           "added": "2026-12-20"
         }
       ]

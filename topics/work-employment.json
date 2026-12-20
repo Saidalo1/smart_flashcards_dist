@@ -3,372 +3,434 @@
     "english": "Eager beaver [n]",
     "uzbek": "a very keen worker",
     "hint": "Someone who is extremely enthusiastic and works very hard. Ex: Don't be such an eager beaver, we have a lot of time to complete the task.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "o'ta g'ayratli ishchi"
   },
   {
     "english": "Burden [n]",
     "uzbek": "a heavy duty or worry",
     "hint": "A duty, responsibility, or something that causes worry, stress or hard work. Ex: Her illness placed a heavy financial burden on her family.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "og'ir yuk, tashvish"
   },
   {
     "english": "Meet someone's needs [v]",
     "uzbek": "to satisfy needs",
     "hint": "To satisfy someone's needs or basic requirements. Ex: He has a satisfying job, but it doesn't pay enough to meet his needs.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "ehtiyojlarini qondirmoq"
   },
   {
     "english": "Take on [v]",
     "uzbek": "to accept a task",
     "hint": "To undertake or accept to do something, especially challenging work. Ex: He's not afraid to take on challenging work.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "zimmasiga olmoq"
   },
   {
     "english": "Doable [adj]",
     "uzbek": "possible to achieve",
     "hint": "Capable of being achieved or possible to do. Ex: Passing the reading and writing tests is doable.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "udda qilsa bo'ladigan"
   },
   {
     "english": "Career [n]",
     "uzbek": "a working life job",
     "hint": "The job or profession that you do during your working life. Ex: He was happy to have chosen a career that suited his personality perfectly.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "karyera, kasbiy faoliyat"
   },
   {
     "english": "Deadline [n]",
     "uzbek": "a final time limit",
     "hint": "A time when something is due or must be finished. Ex: He is having trouble meeting the deadline.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "oxirgi muddat"
   },
   {
     "english": "Overtime [adv]",
     "uzbek": "extra working hours",
     "hint": "Beyond the usual time; extra time spent at work. Ex: He was forced to work overtime.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "ish vaqtidan tashqari"
   },
   {
     "english": "Probation [n]",
     "uzbek": "a job trial period",
     "hint": "A period when a new employee is tested for suitability. Ex: John has been hired for a period of probation of 6 months.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "sinov muddati"
   },
   {
     "english": "Handle someone's workload [v]",
     "uzbek": "to manage one's work",
     "hint": "To manage the amount of work that someone has to do. Ex: He cannot handle his workload! He is stressing out!",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "ish yukini uddalamoq"
   },
   {
     "english": "Handwork [n]",
     "uzbek": "work done by hand",
     "hint": "Creating something with the hands rather than by machines. Ex: I loved to do handwork activities when I was a teenager.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "qo'l mehnati"
   },
   {
     "english": "Out of steam [expr]",
     "uzbek": "tired and without energy",
     "hint": "To lose energy; tired and exhausted. Ex: I am out of steam to finish setting up as it's been a hard week.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "holdan toygan, charchagan"
   },
   {
     "english": "Applicant [n]",
     "uzbek": "a job seeker",
     "hint": "Someone who makes a formal request for a job. Ex: Applicants were requested to submit their resumes.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "ariza topshiruvchi, nomzod"
   },
   {
     "english": "Dream career [n]",
     "uzbek": "an ideal desired job",
     "hint": "A job or profession that someone strongly desires to have. Ex: Inspired by art, designing themed lands is his dream career.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "orzu qilingan kasb"
   },
   {
     "english": "Carry on [v]",
     "uzbek": "to continue doing",
     "hint": "To continue to do something without stopping. Ex: I'll carry on working until I'm 60.",
-    "category": "Work & Employment (1-15)"
+    "category": "Work & Employment (1-15)",
+    "uz_meaning": "davom ettirmoq"
   },
   {
     "english": "Productivity [n]",
     "uzbek": "efficiency of output",
     "hint": "The quality or rate of producing something effectively. Ex: His work productivity improves, and his stress level goes way down.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "samaradorlik, mahsuldorlik"
   },
   {
     "english": "Observe [v]",
     "uzbek": "to watch closely",
     "hint": "To watch, look at, or monitor carefully. Ex: The patient must be observed constantly.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "kuzatmoq"
   },
   {
     "english": "Ambition [n]",
     "uzbek": "strong drive to succeed",
     "hint": "A strong desire to do or to achieve something important. Ex: My ambition is to become a jet pilot.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "katta maqsad, intilish"
   },
   {
     "english": "Manual work [n]",
     "uzbek": "physical hand labor",
     "hint": "Work involving the hands and physical strength, not an office job. Ex: Sewing is manual work.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "jismoniy qo'l mehnati"
   },
   {
     "english": "Retail staff [n]",
     "uzbek": "shop sales workers",
     "hint": "Employees who sell products directly to the public. Ex: Retail staff are trained to communicate with customers.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "chakana savdo xodimlari"
   },
   {
     "english": "Collaborate [v]",
     "uzbek": "to work together",
     "hint": "To work jointly with others to create or achieve something. Ex: He agreed to collaborate with her in writing his biography.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "hamkorlik qilmoq"
   },
   {
     "english": "Follow in someone's footsteps [v]",
     "uzbek": "to copy someone's path",
     "hint": "To do the same job or live the same way as someone else. Ex: She followed in her father's footsteps and became a teacher.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "birovning izidan bormoq"
   },
   {
     "english": "Work things out [v]",
     "uzbek": "to find a solution",
     "hint": "To solve a problem or arrange something successfully. Ex: We help them to work things out.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "hal qilmoq, yechim topmoq"
   },
   {
     "english": "Manually [adv]",
     "uzbek": "done by hand",
     "hint": "By hand rather than automatically by a machine. Ex: The work was done manually, not by a machine.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "qo'lda"
   },
   {
     "english": "Dedicated [adj]",
     "uzbek": "devoted to a task",
     "hint": "Devoted or totally committed to something, a task, or a purpose. Ex: My father is very dedicated to his work.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "fidoyi, sadoqatli"
   },
   {
     "english": "Be willing to [v]",
     "uzbek": "to be ready to help",
     "hint": "To be ready or happy to do something if necessary. Ex: He was willing to admit he was wrong.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "tayyor / xohishli bo'lmoq"
   },
   {
     "english": "Sort out [v]",
     "uzbek": "to solve problems",
     "hint": "To deal with your own or someone else's problems successfully. Ex: We need to get these problems sorted out as soon as possible.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "tartibga solmoq, hal qilmoq"
   },
   {
     "english": "Associate with [v]",
     "uzbek": "to spend time with",
     "hint": "To connect with or spend time with particular people. Ex: I don't associate with people like him.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "muloqotda bo'lmoq, bog'lanmoq"
   },
   {
     "english": "Keep someone from doing something [v]",
     "uzbek": "to stop someone from",
     "hint": "To prevent or stop someone from doing something. Ex: His snoring kept me from falling asleep.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "to'sqinlik qilmoq"
   },
   {
     "english": "Determined [adj]",
     "uzbek": "firm and decided",
     "hint": "Making a firm decision to do something and not to change it. Ex: He is a very determined person. He will get the job he wants.",
-    "category": "Work & Employment (16-30)"
+    "category": "Work & Employment (16-30)",
+    "uz_meaning": "qat'iyatli"
   },
   {
     "english": "By trial and error [expr]",
     "uzbek": "learning from mistakes",
     "hint": "To learn something by trying different methods and learning from mistakes. Ex: Science progresses by trial and error.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "tajriba va xatolar orqali"
   },
   {
     "english": "Stable [adj]",
     "uzbek": "steady and unchanging",
     "hint": "Firmly fixed and not likely to change or fail. Ex: The temperature is quite stable from day to day.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "barqaror"
   },
   {
     "english": "Day off [n]",
     "uzbek": "a day without work",
     "hint": "A day when you do not have to go to work. Ex: You should take a day off.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "dam olish kuni"
   },
   {
     "english": "Get the hang of [v]",
     "uzbek": "to learn how to do",
     "hint": "To understand the technique of how to operate or do something. Ex: I'm starting to get the hang of how this computer works.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "sirini bilib olmoq, o'rganmoq"
   },
   {
     "english": "Apply for [v]",
     "uzbek": "to request a job",
     "hint": "To make a formal written request for a job or course. Ex: He's applied for a job with an insurance company.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "ariza topshirmoq"
   },
   {
     "english": "Strides [n]",
     "uzbek": "big advances forward",
     "hint": "Advances or improvements in the way something is progressing. Ex: The government has made great strides in reducing poverty.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "katta yutuqlar, siljishlar"
   },
   {
     "english": "Experience [v]",
     "uzbek": "to go through something",
     "hint": "To have something happen to you and affect your feelings. Ex: I experienced intense cold at the South Pole last year.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "boshdan kechirmoq"
   },
   {
     "english": "Dedicate [v]",
     "uzbek": "to devote time/effort",
     "hint": "To devote your time and effort to someone or something. Ex: He has dedicated all his life to helping poor people.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "bag'ishlamoq"
   },
   {
     "english": "Confront [v]",
     "uzbek": "to face a problem",
     "hint": "To deal directly with a problem or difficult situation. Ex: A soldier often has to confront danger.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "duch kelmoq, yuzlashmoq"
   },
   {
     "english": "Hardship [n]",
     "uzbek": "severe difficulty",
     "hint": "A situation that is severe, difficult, and unpleasant. Ex: The soldiers had to endure great hardship during the war.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "qiyinchilik, mashaqqat"
   },
   {
     "english": "Sacrifice [n]",
     "uzbek": "giving up something valuable",
     "hint": "The act of giving up something important to help someone or achieve a goal. Ex: After his wife died, he made sacrifices to take care of his children.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "qurbonlik, voz kechish"
   },
   {
     "english": "Incentive [n]",
     "uzbek": "something that motivates",
     "hint": "Something that motivates or encourages you to do something. Ex: The workers have no incentive to work harder.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "rag'bat, turtki"
   },
   {
     "english": "Tension [n]",
     "uzbek": "stress and strain",
     "hint": "The state of being stressed, nervous, or under emotional strain. Ex: There was a lot of tension at the meeting.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "taranglik, asabiylik"
   },
   {
     "english": "Criticism [n]",
     "uzbek": "expressing disapproval",
     "hint": "The act of expressing disapproval of someone or something. Ex: She ignored the criticisms of her friends.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "tanqid"
   },
   {
     "english": "Be engrossed in something [v]",
     "uzbek": "completely focused on",
     "hint": "To be completely absorbed and focused on something. Ex: She seemed completely engrossed in her work.",
-    "category": "Work & Employment (31-45)"
+    "category": "Work & Employment (31-45)",
+    "uz_meaning": "butunlay berilib ketmoq"
   },
   {
     "english": "Recharge one's energy [v]",
     "uzbek": "to rest and recover",
     "hint": "To recover your strength and energy by resting for a time. Ex: We enjoyed a week away at the coast and recharged our energy.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "kuch-quvvatni tiklamoq"
   },
   {
     "english": "Career advancement [n]",
     "uzbek": "moving up at work",
     "hint": "Development and progress in your job or profession. Ex: Lifelong learning is essential to career advancement.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "lavozimda ko'tarilish"
   },
   {
     "english": "Diligence [n]",
     "uzbek": "careful hard work",
     "hint": "Careful and determined effort in your work or studies. Ex: I praised him for his diligence.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "tirishqoqlik, g'ayrat"
   },
   {
     "english": "Earn a living [v]",
     "uzbek": "to make money working",
     "hint": "To earn enough money to pay for your living costs. Ex: She earns a living as a writer.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "tirikchilik uchun pul topmoq"
   },
   {
     "english": "Play an essential part in something [expr]",
     "uzbek": "have an important role",
     "hint": "To have a very important role in making something succeed. Ex: He plays an essential part in running the business smoothly.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "muhim rol o'ynamoq"
   },
   {
     "english": "Determination [n]",
     "uzbek": "firmness of purpose",
     "hint": "The quality that makes someone keep trying to do something. Ex: I admired him for his determination.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "qat'iyat, azm-u qaror"
   },
   {
     "english": "Perseverance [n]",
     "uzbek": "continuing despite obstacles",
     "hint": "Continued effort to achieve something despite difficulties and obstacles. Ex: There's no success without perseverance.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "matonat, sabot"
   },
   {
     "english": "Overcome [v]",
     "uzbek": "to defeat a difficulty",
     "hint": "To succeed in dealing with a problem or difficulty blocking progress. Ex: We have to overcome many difficulties.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "yengib o'tmoq"
   },
   {
     "english": "Acquire experience / knowledge / skill [v]",
     "uzbek": "to gain through effort",
     "hint": "To gain experience, knowledge, or skill by your own efforts. Ex: I try to acquire knowledge by reading books every evening.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "tajriba/bilim/ko'nikma orttirmoq"
   },
   {
     "english": "Move up the career ladder [v]",
     "uzbek": "to get promoted",
     "hint": "To take actions that make progress and rise in your career. Ex: He can move up the career ladder in his current position.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "mansab pillapoyasidan ko'tarilmoq"
   },
   {
     "english": "Commitment [n]",
     "uzbek": "willingness to work hard",
     "hint": "The willingness to work hard or be dedicated to a job or activity. Ex: We've always had a commitment to customer service.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "sadoqat, mas'uliyat"
   },
   {
     "english": "Proceed [v]",
     "uzbek": "to begin or continue",
     "hint": "To begin or continue an action or process. Ex: The district attorney is unwilling to proceed due to insufficient evidence.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "davom ettirmoq, boshlamoq"
   },
   {
     "english": "Self-motivated [adj]",
     "uzbek": "driven without pushing",
     "hint": "Capable of hard work without needing encouragement from others. Ex: He is highly self-motivated, productive and successful.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "o'zini o'zi ruhlantiruvchi"
   },
   {
     "english": "Demanding [adj]",
     "uzbek": "needing much effort",
     "hint": "Needing a lot of effort, skill, or attention. Ex: My job is quite demanding at times, but I really enjoy it.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "katta mehnat talab qiluvchi"
   },
   {
     "english": "Work on [v]",
     "uzbek": "to try to improve",
     "hint": "To try hard to repair, develop, or improve something. Ex: You need to work on your pronunciation every day if you want to pass the exam.",
-    "category": "Work & Employment (46-60)"
+    "category": "Work & Employment (46-60)",
+    "uz_meaning": "ustida ishlamoq, yaxshilamoq"
   },
   {
     "english": "Job prospects [n]",
     "uzbek": "future work chances",
     "hint": "The possibility of being successful and having more opportunities at work. Ex: After he graduated top of his class at Harvard, his job prospects looked great.",
-    "category": "Work & Employment (61-62)"
+    "category": "Work & Employment (61-62)",
+    "uz_meaning": "ish istiqbollari"
   },
   {
     "english": "Work environment [n]",
     "uzbek": "workplace conditions",
     "hint": "The surrounding physical and social conditions in which you work. Ex: A positive work environment helps employees stay productive.",
-    "category": "Work & Employment (61-62)"
+    "category": "Work & Employment (61-62)",
+    "uz_meaning": "ish muhiti"
   }
 ]
