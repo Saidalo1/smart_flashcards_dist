@@ -213,7 +213,182 @@
     "english": "Pose potential health risks [v]",
     "uzbek": "bring possible health risks",
     "hint": "To create or present possible dangers to health. Ex: Contaminated drinking water would pose potential health risks.",
-    "category": "Health & Keeping Fit (31-31)",
+    "category": "Health & Keeping Fit (31-45)",
     "uz_meaning": "sog'liqqa xavf tug'dirmoq"
+  },
+  {
+    "english": "Check-ups [n]",
+    "uzbek": "regular health checks",
+    "hint": "Regular medical visits to check your health. Ex: My parents have health checks and dental check-ups.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "tibbiy ko'riklar"
+  },
+  {
+    "english": "Longevity [n]",
+    "uzbek": "long life span",
+    "hint": "Long life or living for a very long time. Ex: I wish you longevity and good health.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "uzoq umr ko'rish"
+  },
+  {
+    "english": "Be out of condition [expr]",
+    "uzbek": "unfit from no exercise",
+    "hint": "Not healthy or fit due to a lack of exercise. Ex: Many people are out of condition due to the lack of exercise.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "jismoniy formani yo'qotmoq"
+  },
+  {
+    "english": "Get into shape [expr]",
+    "uzbek": "become fit and strong",
+    "hint": "To become strong, fit, and healthy through exercise. Ex: Tom wants to get into shape, so he's started working out every day.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "jismoniy formaga kirmoq"
+  },
+  {
+    "english": "On safety grounds [expr]",
+    "uzbek": "for safety reasons",
+    "hint": "Done or decided for reasons of safety. Ex: The building was closed on safety grounds.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "xavfsizlik sababli"
+  },
+  {
+    "english": "Exert oneself [v]",
+    "uzbek": "make big physical effort",
+    "hint": "To make a great physical or mental effort to do something. Ex: He didn't want to exert himself on such a hot day.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "zo'r bermoq, kuch sarflamoq"
+  },
+  {
+    "english": "Take up regular exercise [v]",
+    "uzbek": "start exercising regularly",
+    "hint": "To begin doing physical exercise regularly as a habit. Ex: Her mother always encourages her to take up regular exercise.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "muntazam mashq boshlamoq"
+  },
+  {
+    "english": "Extreme sports [n]",
+    "uzbek": "dangerous exciting sports",
+    "hint": "Sporting activities that are very dangerous and exciting. Ex: A lot of extreme sports are popular in New Zealand.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "ekstremal sport turlari"
+  },
+  {
+    "english": "Jogging [n]",
+    "uzbek": "gentle steady running",
+    "hint": "The activity of running at a steady, gentle speed for fitness. Ex: I like jogging early in the morning.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "yengil yugurish"
+  },
+  {
+    "english": "Do aerobics / yoga [v]",
+    "uzbek": "do active fitness exercise",
+    "hint": "Active physical exercises for fitness, flexibility, or calm. Ex: I do aerobics and weight training at the gym.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "aerobika / yoga bilan shug'ullanmoq"
+  },
+  {
+    "english": "Be addicted to [adj]",
+    "uzbek": "unable to stop habit",
+    "hint": "Unable to stop doing or using something as a strong habit. Ex: She's addicted to junk food.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "qaram bo'lmoq, o'rganib qolmoq"
+  },
+  {
+    "english": "A sedentary lifestyle [n]",
+    "uzbek": "inactive low-exercise life",
+    "hint": "An inactive lifestyle with very little exercise or physical activity. Ex: Nowadays, a sedentary lifestyle is becoming increasingly popular.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "kamharakat turmush tarzi"
+  },
+  {
+    "english": "A team player [n]",
+    "uzbek": "good group cooperator",
+    "hint": "Someone who willingly cooperates well with others in a group. Ex: Employers want to hire people who are good team players.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "jamoa bilan ishlay oladigan odam"
+  },
+  {
+    "english": "Have a go [v]",
+    "uzbek": "to try or attempt",
+    "hint": "To try or make an attempt to do something new. Ex: I've never sat on a horse so far, but I'll have a go.",
+    "category": "Health & Keeping Fit (31-45)",
+    "uz_meaning": "sinab ko'rmoq, urinib ko'rmoq"
+  },
+  {
+    "english": "Thoroughness [n]",
+    "uzbek": "careful attention to detail",
+    "hint": "Doing something very carefully with great attention to detail. Ex: I appreciate the thoroughness of her report.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "puxtalik, sinchkovlik"
+  },
+  {
+    "english": "Lifestyle [n]",
+    "uzbek": "the way one lives",
+    "hint": "The habits, choices, and way in which a person lives. Ex: They lived a very lavish lifestyle.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "turmush tarzi"
+  },
+  {
+    "english": "Alleviate [v]",
+    "uzbek": "make less severe",
+    "hint": "To make pain, suffering, or a problem less severe. Ex: The doctor gave her an injection to alleviate the pain.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "yengillashtirmoq, kamaytirmoq"
+  },
+  {
+    "english": "Flourish [v]",
+    "uzbek": "grow well and succeed",
+    "hint": "To grow or develop in a healthy, vigorous, or successful way. Ex: The arts began to flourish at that time.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "gullab-yashnamoq, rivojlanmoq"
+  },
+  {
+    "english": "Take up sport [expr]",
+    "uzbek": "to start doing sport",
+    "hint": "To begin practicing or playing a sport regularly. Ex: More and more men, women and children took up sport for fun.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "sport bilan shug'ullana boshlamoq"
+  },
+  {
+    "english": "Physical fitness [n]",
+    "uzbek": "good health and strength",
+    "hint": "Good health and strength achieved through sports and regular exercise. Ex: She set goals for improving her physical fitness.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "jismoniy tayyorgarlik"
+  },
+  {
+    "english": "Stamina [n]",
+    "uzbek": "lasting physical strength",
+    "hint": "Physical or mental strength to sustain prolonged effort. Ex: He needs stamina to be a long-distance runner.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "chidamlilik, toqat"
+  },
+  {
+    "english": "In good shape [expr]",
+    "uzbek": "in good physical condition",
+    "hint": "Physically fit, strong, and healthy. Ex: He is in good shape for the marathon.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "yaxshi jismoniy formada"
+  },
+  {
+    "english": "Burn a lot of calories [expr]",
+    "uzbek": "use up much energy",
+    "hint": "To use up a large amount of energy through activity or exercise. Ex: Running an hour every morning in the park will burn a lot of calories.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "ko'p kaloriya yoqmoq"
+  },
+  {
+    "english": "Flexibility [n]",
+    "uzbek": "bending body easily",
+    "hint": "The ability to move and bend your body easily. Ex: Her great strength lies in her flexibility.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "egiluvchanlik, moslashuvchanlik"
+  },
+  {
+    "english": "Meditation [n]",
+    "uzbek": "deep calm silent focus",
+    "hint": "Thinking deeply in silence to relax and make your mind feel calm. Ex: Meditation helps reduce stress and improve focus.",
+    "category": "Health & Keeping Fit (46-56)",
+    "uz_meaning": "meditatsiya, xotirjam fikr jamlash"
   }
 ]
