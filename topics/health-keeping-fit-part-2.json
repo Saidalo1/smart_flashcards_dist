@@ -1,0 +1,359 @@
+[
+  {
+    "english": "Well-being [n]",
+    "uzbek": "health and happiness",
+    "hint": "The state of being comfortable, healthy, happy, and prosperous. Ex: They are trying hard to improve their well-being.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "farovonlik, salomatlik va baxt"
+  },
+  {
+    "english": "Obese [adj]",
+    "uzbek": "extremely overweight",
+    "hint": "Extremely fat or overweight with excessive body fat. Ex: Obese people tend to find it very difficult to stop overeating.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "haddan tashqari semiz"
+  },
+  {
+    "english": "Provide someone with a healthy diet [v]",
+    "uzbek": "give healthy food",
+    "hint": "To give someone food and nutrition that is good for their health. Ex: They need us to provide them with a healthy diet, fresh water, and shelter.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "sog'lom ovqat bilan ta'minlamoq"
+  },
+  {
+    "english": "Endure [v]",
+    "uzbek": "suffer something painful",
+    "hint": "To experience and suffer through something painful or unpleasant. Ex: Students usually have to endure a lot of pressure during exam time.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "bardosh bermoq, chidamoq"
+  },
+  {
+    "english": "Mature [adj]",
+    "uzbek": "fully grown adult-like",
+    "hint": "Fully grown or behaving in a sensible, adult way. Ex: Lucy is only 6 years old, but she is very mature for her age.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "yetuk, ulg'aygan"
+  },
+  {
+    "english": "Sports fan [n]",
+    "uzbek": "person loving sport",
+    "hint": "A person who is very interested in and enthusiastic about sport. Ex: The Olympic stadium was filled with thousands of sports fans.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "sport ishqibozi"
+  },
+  {
+    "english": "Keep fit [v]",
+    "uzbek": "stay physically healthy",
+    "hint": "To stay in good physical condition through regular exercise. Ex: He keeps fit by jogging every morning.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "jismoniy formani saqlamoq"
+  },
+  {
+    "english": "Work out at the gym [expr]",
+    "uzbek": "exercise at gym",
+    "hint": "To train the body through physical exercise at a gym. Ex: I work out at the gym every Sunday.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "sport zalida shug'ullanmoq"
+  },
+  {
+    "english": "Energize [v]",
+    "uzbek": "make feel energetic",
+    "hint": "To make someone feel full of energy or enthusiasm. Ex: We felt very energized after our holiday.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "kuch-quvvat bermoq, tetiklashtirmoq"
+  },
+  {
+    "english": "Take regular exercise [v]",
+    "uzbek": "exercise regularly",
+    "hint": "To do physical activity on a regular basis to improve health and fitness. Ex: She has a healthy diet and takes regular exercise.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "muntazam mashq qilmoq"
+  },
+  {
+    "english": "Mental health problem [n]",
+    "uzbek": "illness of the mind",
+    "hint": "A health condition affecting someone's mind, mood, or emotions. Ex: He can't leave home because of his mental health problem.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "ruhiy salomatlik muammosi"
+  },
+  {
+    "english": "Take gentle exercise [v]",
+    "uzbek": "do light exercise",
+    "hint": "To do physical exercise that does not require a lot of force or effort. Ex: We keep fit by taking gentle exercise, like jogging or even a walk in the park.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "yengil jismoniy mashq qilmoq"
+  },
+  {
+    "english": "Chronic illness [n]",
+    "uzbek": "long-lasting disease",
+    "hint": "A disease that persists for a long time and is difficult to cure (also: chronic disease). Ex: Children with chronic illnesses may be ill at any given time.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "surunkali kasallik"
+  },
+  {
+    "english": "Diabetes [n]",
+    "uzbek": "chronic blood-sugar disease",
+    "hint": "A chronic disease affecting how the body handles sugar, causing excess urine and thirst. Ex: He can't eat cake because he suffers from diabetes.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "qandli diabet"
+  },
+  {
+    "english": "Obesity [n]",
+    "uzbek": "being dangerously overweight",
+    "hint": "The condition of being very fat in an unhealthy way. Ex: Obesity can increase the risk of heart disease.",
+    "category": "Health & Keeping Fit (Part 2) (1-15)",
+    "uz_meaning": "semizlik, ortiqcha vazn"
+  },
+  {
+    "english": "Vaccines [n]",
+    "uzbek": "substances preventing disease",
+    "hint": "Substances put into the blood to protect someone from getting a disease. Ex: Vaccines deliver antibodies that fight disease.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "vaksinalar, emlash vositalari"
+  },
+  {
+    "english": "Sufferings [n]",
+    "uzbek": "pain and unhappiness",
+    "hint": "The state of undergoing physical or emotional pain and unhappiness. Ex: This medicine helps to alleviate the sufferings of the patient.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "azob-uqubatlar, dardlar"
+  },
+  {
+    "english": "Voluntary activities [n]",
+    "uzbek": "unpaid helpful activities",
+    "hint": "Activities that people do willingly without getting paid. Ex: Good citizens participate in a variety of voluntary activities throughout the year.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "ko'ngilli mashg'ulotlar"
+  },
+  {
+    "english": "Build muscle [v]",
+    "uzbek": "gain muscle mass",
+    "hint": "To increase the size and strength of your muscles through exercise. Ex: He is starting to walk now and wants to build his muscles.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "mushak chiqarmoq, baquvvatlashmoq"
+  },
+  {
+    "english": "Football fan [n]",
+    "uzbek": "someone liking football",
+    "hint": "A person who enjoys watching and supporting football. Ex: I'm a football fan.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "futbol ishqibozi"
+  },
+  {
+    "english": "Football season [n]",
+    "uzbek": "time football is played",
+    "hint": "The period of the year when official football matches are played. Ex: The British football season begins in August and ends in May.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "futbol mavsumi"
+  },
+  {
+    "english": "Sports centre [n]",
+    "uzbek": "building for sports",
+    "hint": "A specific building where people can play different sports (also: fitness centre). Ex: My brother practices fencing at a local sports centre.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "sport markazi"
+  },
+  {
+    "english": "Sports facilities [n]",
+    "uzbek": "equipment for sports",
+    "hint": "The buildings, equipment, and services provided for doing sports. Ex: I chose this gym because it offers a wide range of sports facilities.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "sport jihozlari va sharoitlari"
+  },
+  {
+    "english": "Champion [n]",
+    "uzbek": "competition winner",
+    "hint": "Someone who wins first prize in a competition. Ex: After winning all the matches, he became the champion.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "chempion, g'olib"
+  },
+  {
+    "english": "Warm up [v]",
+    "uzbek": "do light pre-sport exercise",
+    "hint": "To perform light exercises before starting a sport to avoid injury. Ex: I usually warm up 10 mins before doing exercises.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "qizishib olmoq, badan qizdirmoq"
+  },
+  {
+    "english": "Maintain [v]",
+    "uzbek": "keep something the same",
+    "hint": "To take care of something and keep it in the same good condition. Ex: She has found it difficult to maintain a healthy weight.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "saqlab turmoq, bir maromda ushlamoq"
+  },
+  {
+    "english": "Nutrients [n]",
+    "uzbek": "essential food substances",
+    "hint": "Substances in food that provide nourishment needed to live and grow. Ex: Fresh fruit provides many nutrients such as vitamin C.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "ozuqa moddalari"
+  },
+  {
+    "english": "Overweight [adj]",
+    "uzbek": "heavier than healthy",
+    "hint": "Having excessive or extra weight above what is considered healthy. Ex: Tom's a bit overweight, but formerly he was quite a good athlete.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "ortiqcha vaznli"
+  },
+  {
+    "english": "Health problems [n]",
+    "uzbek": "issues hurting health",
+    "hint": "Conditions or illnesses that have bad effects on someone's health. Ex: She has chronic health problems.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "sog'liq muammolari"
+  },
+  {
+    "english": "In good health [expr]",
+    "uzbek": "to be healthy",
+    "hint": "Being physically well and free from illness. Ex: I think it's necessary to sleep well to keep in good health.",
+    "category": "Health & Keeping Fit (Part 2) (16-30)",
+    "uz_meaning": "sog'lig'i yaxshi, sog'lom"
+  },
+  {
+    "english": "In poor health [expr]",
+    "uzbek": "to be unhealthy",
+    "hint": "Being weak, unwell, or suffering from illness. Ex: He has been in poor health ever since he caught a flu last year.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "sog'lig'i yomon, betob"
+  },
+  {
+    "english": "Allergy [n]",
+    "uzbek": "reaction to food/substances",
+    "hint": "A physical reaction to specific foods, pollen, or substances. Ex: His allergy is life-threatening.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "allergiya"
+  },
+  {
+    "english": "Infection [n]",
+    "uzbek": "disease from bacteria/viruses",
+    "hint": "A disease caused by bacteria, viruses, or other germs entering the body. Ex: Her ear infection caused her acute pain.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "infeksiya, yuqumli yallig'lanish"
+  },
+  {
+    "english": "Vulnerable [adj]",
+    "uzbek": "easily hurt or harmed",
+    "hint": "Easily physically, emotionally, or mentally hurt or affected. Ex: The elderly are particularly vulnerable to the flu.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "zaif, himoyasiz, tez ta'sirlanuvchi"
+  },
+  {
+    "english": "Cut down on [v]",
+    "uzbek": "reduce amount used",
+    "hint": "To reduce the amount or frequency of something. Ex: The office is trying to cut down on electricity consumption.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "kamaytirmoq, qisqartirmoq"
+  },
+  {
+    "english": "Nervous breakdown [n]",
+    "uzbek": "severe mental exhaustion",
+    "hint": "A serious mental crisis resulting from severe depression, insomnia, and anxiety. Ex: If Peter does not rest more, he may have a nervous breakdown.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "asabiy buzilish, kuchli ruhiy tushkunlik"
+  },
+  {
+    "english": "Plastic surgery [n]",
+    "uzbek": "body-reshaping operation",
+    "hint": "Surgery to reshape, repair, or resize body parts for injury or cosmetic reasons. Ex: He needed plastic surgery on his face.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "plastik jarrohlik"
+  },
+  {
+    "english": "Common cold [n]",
+    "uzbek": "mild sneezing/cough illness",
+    "hint": "A slight, common illness causing sneezing, coughing, a runny nose, and fever. Ex: The common cold is found everywhere in the world.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "oddiy shamollash"
+  },
+  {
+    "english": "Cancer [n]",
+    "uzbek": "serious abnormal-cell disease",
+    "hint": "An extremely serious disease caused by abnormal cells growing in the body. Ex: Smoking can double the risk of lung cancer.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "saraton kasalligi"
+  },
+  {
+    "english": "Childhood diseases [n]",
+    "uzbek": "illnesses caught young",
+    "hint": "Illnesses such as mumps, chickenpox, or measles typically caught in childhood. Ex: Vaccinations help prevent childhood diseases.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "bolalar kasalliklari"
+  },
+  {
+    "english": "Addict [n]",
+    "uzbek": "person unable to stop",
+    "hint": "A person who compulsively uses or does something, especially something harmful. Ex: He is a TV addict and watches as much as he can.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "qaram odam, ruju qo'ygan kishi"
+  },
+  {
+    "english": "Runny nose [n]",
+    "uzbek": "nose producing excess liquid",
+    "hint": "A nose that has more liquid flowing from it than usual. Ex: He has a sore throat and runny nose.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "burun oqishi"
+  },
+  {
+    "english": "Painkillers [n]",
+    "uzbek": "medicine relieving pain",
+    "hint": "A type of medicine taken to reduce or stop physical pain. Ex: When I woke up, he was in so much pain that he took some painkillers.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "og'riq qoldiruvchi dorilar"
+  },
+  {
+    "english": "Diagnose [v]",
+    "uzbek": "identify an illness",
+    "hint": "To recognize a physical or mental problem by examining the patient. Ex: The child had been diagnosed with asthma.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "tashxis qo'ymoq"
+  },
+  {
+    "english": "Stutter [v]",
+    "uzbek": "repeat word sounds",
+    "hint": "To repeat the sounds of words over and over in an uncontrolled way. Ex: He stutters sometimes when he's excited.",
+    "category": "Health & Keeping Fit (Part 2) (31-45)",
+    "uz_meaning": "duduqlanmoq"
+  },
+  {
+    "english": "Alive and kicking [adj]",
+    "uzbek": "healthy and active",
+    "hint": "Very healthy, energetic, and still active. Ex: My grandfather is almost 90 but he's still alive and kicking.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "sog'-salomat va tetik"
+  },
+  {
+    "english": "Black out [v]",
+    "uzbek": "suddenly lose consciousness",
+    "hint": "To suddenly faint or lose consciousness for a short time. Ex: He blacked out and collapsed on the floor.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "hushidan ketmoq"
+  },
+  {
+    "english": "Be under the weather [expr]",
+    "uzbek": "feel slightly sick",
+    "hint": "To not feel well or feel slightly ill. Ex: I'm feeling a bit under the weather. I think I've caught a cold.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "tobi qochmoq, mazasi bo'lmaslik"
+  },
+  {
+    "english": "Phone in sick [expr]",
+    "uzbek": "call work saying ill",
+    "hint": "To call your boss to tell them you are too ill to go to work. Ex: I phoned in sick to let my boss know I wouldn't be coming in.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "kasalligi sababli ishga qo'ng'iroq qilib ruxsat so'ramoq"
+  },
+  {
+    "english": "Sick as a dog [expr]",
+    "uzbek": "extremely ill",
+    "hint": "Very sick or extremely ill (similar to: be at death's door). Ex: I caught a flu and for three days I was as sick as a dog.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "juda og'ir kasal, qattiq betob"
+  },
+  {
+    "english": "White as a sheet [expr]",
+    "uzbek": "very pale from shock/illness",
+    "hint": "Looking very pale, usually due to illness, shock, or fear. Ex: She went as white as a sheet when she heard the news.",
+    "category": "Health & Keeping Fit (Part 2) (46-51)",
+    "uz_meaning": "rangi oqarib ketgan (qo'rquv/kasallikdan)"
+  }
+]
