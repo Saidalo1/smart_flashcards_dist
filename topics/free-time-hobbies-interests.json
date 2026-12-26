@@ -1,0 +1,275 @@
+[
+  {
+    "english": "Take a nap [v]",
+    "uzbek": "short daytime sleep",
+    "hint": "To have a short period of sleep, especially during the day (also: have a nap). Ex: I take a nap almost every day after lunch.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "biroz mizg'ib olmoq"
+  },
+  {
+    "english": "Relax [v]",
+    "uzbek": "calm down, release tension",
+    "hint": "To take it easy, calm down, and release tension or anxiety. Ex: I like to take a bath to relax after a hard day at work.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "dam olmoq, bo'shashmoq"
+  },
+  {
+    "english": "Set aside some time [v]",
+    "uzbek": "reserve some time",
+    "hint": "To take or reserve a period of time for a specific purpose. Ex: We set aside some time to discuss the new project.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "biroz vaqt ajratmoq"
+  },
+  {
+    "english": "Take up [v]",
+    "uzbek": "start a new activity",
+    "hint": "To start learning or doing something new as a hobby or habit. Ex: He decided to take up photography as a hobby.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "boshlamoq, shug'ullana boshlamoq"
+  },
+  {
+    "english": "Take part [v]",
+    "uzbek": "participate in something",
+    "hint": "To join in or participate in an event or activity. Ex: He took part in the sporting event.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "ishtirok etmoq, qatnashmoq"
+  },
+  {
+    "english": "Be in the mood [expr]",
+    "uzbek": "feel like doing something",
+    "hint": "To feel inclined or want to do something right now. Ex: I'm in the mood to listen to music online.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "kayfiyati bo'lmoq, xohishi bo'lmoq"
+  },
+  {
+    "english": "Tend to [adv]",
+    "uzbek": "usually or frequently",
+    "hint": "To be likely to do something usually, regularly, or frequently. Ex: When he is tired, he tends to make mistakes.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "odatda shunday qilmoq, moyil bo'lmoq"
+  },
+  {
+    "english": "Have a stroll [v]",
+    "uzbek": "take a relaxed walk",
+    "hint": "To go for a short walk somewhere in a leisurely and relaxed way. Ex: We had a stroll at night along the beach.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "sayr qilmoq, aylanib kelmoq"
+  },
+  {
+    "english": "Rock climbing [n]",
+    "uzbek": "climbing rocky cliffs",
+    "hint": "The activity or sport of climbing steep rocky cliffs. Ex: People who enjoy rock climbing are adventurous and brave.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "qoyaga chiqish (sport turi)"
+  },
+  {
+    "english": "Hiking [n]",
+    "uzbek": "long countryside walks",
+    "hint": "The activity of going on long walks in the countryside for pleasure or exercise. Ex: We'll get in some fishing and hiking and perhaps some hunting.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "piyoda sayohat (tog'/tabiatga)"
+  },
+  {
+    "english": "Do-It-Yourself [adj]",
+    "uzbek": "making without help",
+    "hint": "Also known as DIY, the activity of building or fixing things yourself without professional help. Ex: A do-it-yourself kit for building a radio.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "o'zingiz yasaydigan (DIY)"
+  },
+  {
+    "english": "Barely [adv]",
+    "uzbek": "scarcely, hardly",
+    "hint": "Only just; scarcely or hardly at all. Ex: Tom hurt his leg and can barely walk.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "zo'rg'a, deyarli yo'q"
+  },
+  {
+    "english": "Fast-paced [adj]",
+    "uzbek": "moving quickly, very busy",
+    "hint": "Happening, changing, or moving very quickly and energetically. Ex: Our shop is very fast-paced and requires people who work well under pressure.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "tezkor, shiddatli"
+  },
+  {
+    "english": "On cloud 9 [expr]",
+    "uzbek": "be extremely happy",
+    "hint": "Feeling extremely joyful, delighted, and happy. Ex: I am on cloud nine in my new car.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "juda baxtli, osmonlarga uchgudek xursand"
+  },
+  {
+    "english": "Sedentary [adj]",
+    "uzbek": "sitting a lot, inactive",
+    "hint": "Tending to spend a lot of time sitting down with little physical exercise. Ex: She has a sedentary job, working as a secretary in an office.",
+    "category": "Free Time, Hobbies & Interests (1-15)",
+    "uz_meaning": "kamharakat, o'tirib ishlaydigan"
+  },
+  {
+    "english": "Every so often [adv]",
+    "uzbek": "occasionally, sometimes",
+    "hint": "Happening from time to time; occasionally. Ex: I meet him at the club every so often.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "vaqti-vaqti bilan, ba'zan"
+  },
+  {
+    "english": "As a rule [adv]",
+    "uzbek": "usually, not always",
+    "hint": "In most cases; usually, though not always. Ex: As a rule, we go shopping on Friday nights.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "odatda, qoida tariqasida"
+  },
+  {
+    "english": "Frequently [adv]",
+    "uzbek": "regularly, often",
+    "hint": "Happening regularly or many times. Ex: We wrote letters to each other frequently.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "tez-tez, muntazam ravishda"
+  },
+  {
+    "english": "Give up [v]",
+    "uzbek": "quit or stop doing",
+    "hint": "To stop doing or quit a habit or activity. Ex: He was right to give up smoking.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "tashlamoq, voz kechmoq"
+  },
+  {
+    "english": "Talent [n]",
+    "uzbek": "special ability or skill",
+    "hint": "A natural, special ability or skill at doing something well. Ex: He has a talent for public speaking.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "iste'dod, qobiliyat"
+  },
+  {
+    "english": "Flexible [adj]",
+    "uzbek": "able to change easily",
+    "hint": "Able to bend, adapt, or change plans easily. Ex: My schedule for the weekend is very flexible.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "moslashuvchan, egiluvchan"
+  },
+  {
+    "english": "Daily routine [n]",
+    "uzbek": "everyday activities",
+    "hint": "The regular set of activities you do every day. Ex: He is quite tired of his daily routine.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "kundalik tartib, kun tartibi"
+  },
+  {
+    "english": "Pursue one's passions [v]",
+    "uzbek": "follow interests and desires",
+    "hint": "To actively follow and work toward the things you love doing. Ex: He wants to pursue his passion for painting.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "qiziqishlari ortidan bormoq"
+  },
+  {
+    "english": "Rarely [adv]",
+    "uzbek": "not very often",
+    "hint": "Happening very infrequently; seldom. Ex: He rarely plays any sports.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "kamdan-kam hollarda"
+  },
+  {
+    "english": "Adopt the habit [v]",
+    "uzbek": "begin doing regularly",
+    "hint": "To start doing something regularly as a new habit. Ex: After his wife's death, he had adopted the habit of smoking.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "odat qilib olmoq"
+  },
+  {
+    "english": "Take an interest in [expr]",
+    "uzbek": "become interested in",
+    "hint": "To start showing curiosity or enthusiasm for something. Ex: He took an interest in politics and education.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "qiziqib qolmoq, qiziqish bildirmoq"
+  },
+  {
+    "english": "Drop in [v]",
+    "uzbek": "visit someone briefly",
+    "hint": "To make a short, casual visit to someone. Ex: My uncle dropped in at my house yesterday.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "birров kirib o'tmoq, xabar olmoq"
+  },
+  {
+    "english": "Hang out [v]",
+    "uzbek": "spend time relaxing",
+    "hint": "To spend a lot of time relaxing with someone in a particular place. Ex: My kids like to hang out at the mall.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "vaqt o'tkazmoq, aylanmoq"
+  },
+  {
+    "english": "Take it easy [v]",
+    "uzbek": "rest or relax",
+    "hint": "To rest, relax, and not work too hard. Ex: Take it easy. Don't work so hard.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "shoshilmay dam olmoq, o'zini qiynamaslik"
+  },
+  {
+    "english": "Intriguing [adj]",
+    "uzbek": "very interesting, fascinating",
+    "hint": "Arousing curiosity or fascination; very interesting. Ex: I love this book. It is intriguing.",
+    "category": "Free Time, Hobbies & Interests (16-30)",
+    "uz_meaning": "qiziqarli, o'ziga tortadigan"
+  },
+  {
+    "english": "To one's liking [expr]",
+    "uzbek": "to someone's taste",
+    "hint": "Suited to what someone enjoys or prefers. Ex: Is the coffee to your liking?",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "didiga mos, ko'nglidagidek"
+  },
+  {
+    "english": "Put off [v]",
+    "uzbek": "delay doing something",
+    "hint": "To postpone or delay doing something until a later time. Ex: Never put off until tomorrow what you can do today.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "keyinga qoldirmoq, kechiktirmoq"
+  },
+  {
+    "english": "Get into the habit of [expr]",
+    "uzbek": "start doing regularly",
+    "hint": "To develop a regular behavior or pattern of doing something. Ex: She's got into the habit of biting her nails when she's nervous.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "odat qilib olmoq, o'rganib qolmoq"
+  },
+  {
+    "english": "Have a good command of [v]",
+    "uzbek": "able to use well",
+    "hint": "To have strong knowledge and ability to use something, especially a language. Ex: She's studied in Japan and has a good command of Japanese.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "yaxshi bilmoq, mukammal egallamoq"
+  },
+  {
+    "english": "Do a good deed [v]",
+    "uzbek": "do a good thing",
+    "hint": "To perform a kind or helpful action for someone. Ex: Helping someone or doing a good deed makes me feel good.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "yaxshi ish qilmoq, savob ish qilmoq"
+  },
+  {
+    "english": "On a regular basis [expr]",
+    "uzbek": "regularly",
+    "hint": "Happening repeatedly at consistent intervals. Ex: My daughter drinks milk on a regular basis, every night.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "muntazam ravishda"
+  },
+  {
+    "english": "Go sightseeing [v]",
+    "uzbek": "visit places of interest",
+    "hint": "To tour and look around famous or interesting places. Ex: We are planning to go sightseeing in Rome next week.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "diqqatga sazovor joylarni tomosha qilmoq"
+  },
+  {
+    "english": "Be passionate about [expr]",
+    "uzbek": "really enjoy doing",
+    "hint": "To have very strong feelings of enthusiasm or love for something. Ex: He is passionate about collecting stamps.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "juda qiziqmoq, ishtiyoqi baland bo'lmoq"
+  },
+  {
+    "english": "Stay up late [expr]",
+    "uzbek": "go to bed late",
+    "hint": "To remain awake past your normal bedtime. Ex: He often stays up late watching movies.",
+    "category": "Free Time, Hobbies & Interests (31-39)",
+    "uz_meaning": "kech yotmoq, tun yarmigacha uyg'oq bo'lmoq"
+  }
+]
