@@ -1,0 +1,93 @@
+[
+  {
+    "english": "Episode [n]",
+    "uzbek": "part of TV series",
+    "hint": "A separate part of shows or television series. Ex: Each episode of that TV drama ends with somebody delivering a profound line.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "qism, epizod, seriya"
+  },
+  {
+    "english": "Mass media [n]",
+    "uzbek": "TV, radio, press, internet",
+    "hint": "Newspapers, magazines, television, radio, and the Internet. Ex: Students will be able to list several mass media.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "ommaviy axborot vositalari (OAV)"
+  },
+  {
+    "english": "Online scams / Internet fraud [n]",
+    "uzbek": "fraud via the Internet",
+    "hint": "A type of fraud performed by a dishonest individual or group who makes use of the Internet in order to make money. Ex: Protect yourself from online scams.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "onlayn firibgarlik, internet firibgarligi"
+  },
+  {
+    "english": "Breaking news [n]",
+    "uzbek": "latest current event news",
+    "hint": "Newly received information about an event that is currently happening. Ex: My father tends to keep up with the latest breaking news around the world.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "tezkor xabarlar, so'nggi yangiliklar"
+  },
+  {
+    "english": "Commercial advertising [n]",
+    "uzbek": "product or service ads",
+    "hint": "Advertising on the radio or television, between or during programmes, for promoting a specific product or service. Ex: Commercial advertising usually involves selling a product or service.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "tijorat reklamasi"
+  },
+  {
+    "english": "Live broadcast [n]",
+    "uzbek": "live TV or radio show",
+    "hint": "Live programmes on television or radio. Ex: We watched a live broadcast of the concert.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "jonli efir, to'g'ridan-to'g'ri ko'rsatuv"
+  },
+  {
+    "english": "Classified ads [n]",
+    "uzbek": "short selling adverts",
+    "hint": "A short advertisement that you put in a newspaper or magazine, usually because you want to sell something. Ex: Unfortunately, too many people misuse classified ads.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "kichik e'lonlar (gazeta/jurnalda)"
+  },
+  {
+    "english": "Periodical [adj]",
+    "uzbek": "published or happening regularly",
+    "hint": "Published regularly (such as a magazine or newspaper on a particular subject) or happening at regular intervals. Ex: She made periodical visits to her dentist.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "davriy, muntazam chiqadigan"
+  },
+  {
+    "english": "Domestic news [n]",
+    "uzbek": "news inside a country",
+    "hint": "Information about something that has happened recently inside a particular country (contrast: international news). Ex: The newspaper provides more international news than domestic news.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "mahalliy / ichki yangiliklar"
+  },
+  {
+    "english": "Keep abreast of something [expr]",
+    "uzbek": "stay up-to-date with info",
+    "hint": "To stay up-to-date with the new information about something. Ex: I often read the newspapers to keep abreast of current affairs.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "yangiliklardan xabardor bo'lib turmoq"
+  },
+  {
+    "english": "Entertaining [adj]",
+    "uzbek": "amusing, funny, enjoyable",
+    "hint": "Amusing, funny, and enjoyable. Ex: This TV program seems to be very entertaining.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "qiziqarli, ko'ngilochar"
+  },
+  {
+    "english": "Informative [adj]",
+    "uzbek": "providing useful information",
+    "hint": "Providing a lot of useful or interesting information. Ex: I read a very informative newspaper article this morning.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "ma'lumotga boy, foydali"
+  },
+  {
+    "english": "Publication [n]",
+    "uzbek": "producing books or magazines",
+    "hint": "The process of producing a book, magazine, journal, or piece of music for public sale. Ex: Our company specializes in the publication of dictionaries.",
+    "category": "The Media (1-13)",
+    "uz_meaning": "nashr qilish, chop etish"
+  }
+]
