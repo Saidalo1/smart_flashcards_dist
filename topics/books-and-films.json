@@ -1,0 +1,324 @@
+[
+  {
+    "english": "Moviegoer [n]",
+    "uzbek": "regular cinema visitor",
+    "hint": "Someone who regularly goes to the cinema to watch films (also: cinemagoer). Ex: Most moviegoers like to bring their own snacks to save money.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "kinoteatrga tez-tez boradigan odam"
+  },
+  {
+    "english": "Sci-fi [n]",
+    "uzbek": "future science fiction",
+    "hint": "A form of fiction based on imagined future science or technology (also: science fiction). Ex: What is your favorite sci-fi movie?",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "ilmiy fantastika"
+  },
+  {
+    "english": "Trailer [n]",
+    "uzbek": "short film preview",
+    "hint": "A series of short scenes from a film or TV program shown in advance to advertise it. Ex: Peter decided to see the movie after watching its exciting trailer.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "treyler, film anonsi"
+  },
+  {
+    "english": "Plot [n]",
+    "uzbek": "events forming a story",
+    "hint": "The main sequence of events in a book, film, or play. Ex: The film's plot is predictable and the acting is mediocre.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "syujet, voqealar rivoji"
+  },
+  {
+    "english": "Spectacular [adj]",
+    "uzbek": "amazing, very impressive",
+    "hint": "Amazing, fantastic, impressive, or very exciting to look at. Ex: The view is spectacular and the atmosphere is absolutely unique.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "hayratlanarli, ajoyib"
+  },
+  {
+    "english": "Suitable for [adj]",
+    "uzbek": "right for a purpose",
+    "hint": "Right or appropriate for a particular person, purpose, or situation. Ex: The movie is not suitable for children.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "mos, munosib"
+  },
+  {
+    "english": "Venue [n]",
+    "uzbek": "place for an event",
+    "hint": "The place where a concert, conference, or sports event takes place. Ex: The coffee house is a great venue for dining and team building.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "tadbir o'tkaziladigan joy"
+  },
+  {
+    "english": "Gig [n]",
+    "uzbek": "single music performance",
+    "hint": "A live performance by a musician, band, or singer. Ex: Do you want to come with me to his gig?",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "jonli konsert, chiqish"
+  },
+  {
+    "english": "Sitcom [n]",
+    "uzbek": "humorous situation comedy",
+    "hint": "A situation comedy series based on funny everyday situations. Ex: We couldn't stop laughing while watching a sitcom.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "sitkom, komediya seriali"
+  },
+  {
+    "english": "Fascinating [adj]",
+    "uzbek": "very interesting",
+    "hint": "Extremely interesting, charming, or captivating. Ex: Last night, I was reading a fascinating book while waiting for him.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "juda qiziqarli, maftunkor"
+  },
+  {
+    "english": "Come highly recommended [expr]",
+    "uzbek": "praised by many people",
+    "hint": "To be strongly praised and recommended by a lot of people. Ex: Books by classic authors always come highly recommended.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "ko'pchilik tomonidan tavsiya etilmoq"
+  },
+  {
+    "english": "Stick in one's mind [expr]",
+    "uzbek": "remembered clearly long",
+    "hint": "To remain clearly remembered for a long time. Ex: He says numbers just stick in his mind!",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "xotirada muhrlanib qolmoq"
+  },
+  {
+    "english": "Keep one's eyes glued to screens [expr]",
+    "uzbek": "watch intensely for long",
+    "hint": "To watch a screen in a very concentrated way for a long time. Ex: He kept his eyes glued to the screen for hours.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "ekrandan ko'z uzmay o'tirmoq"
+  },
+  {
+    "english": "Frustrated [adj]",
+    "uzbek": "annoyed and disappointed",
+    "hint": "Feeling annoyed, disappointed, or dissatisfied because you cannot achieve what you want. Ex: They felt frustrated at the lack of progress.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "asabiylashgan, hafsalasi pir bo'lgan"
+  },
+  {
+    "english": "Grasp [v]",
+    "uzbek": "understand completely",
+    "hint": "To fully comprehend or understand an idea or lesson. Ex: He was able to grasp everything I taught in this lesson.",
+    "category": "Books and Films (1-15)",
+    "uz_meaning": "to'liq tushunmoq, anglamoq"
+  },
+  {
+    "english": "By leaps and bounds [expr]",
+    "uzbek": "very quickly",
+    "hint": "Making progress or improving extremely rapidly. Ex: His Japanese is improving by leaps and bounds.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "juda tez, shiddat bilan"
+  },
+  {
+    "english": "Curious [adj]",
+    "uzbek": "eager to know/learn",
+    "hint": "Having a strong desire to know, learn, or ask about something. Ex: We are very curious about where the animals came from.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "qiziquvchan"
+  },
+  {
+    "english": "Enthralling [adj]",
+    "uzbek": "capturing full attention",
+    "hint": "Holding someone's complete interest and attention. Ex: I found his book absolutely enthralling!",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "o'ziga rom etuvchi, maroqli"
+  },
+  {
+    "english": "Broaden one's knowledge [v]",
+    "uzbek": "widen one's knowledge",
+    "hint": "To expand and increase what you know about something. Ex: He is taking some courses to broaden his knowledge.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "bilimini kengaytirmoq"
+  },
+  {
+    "english": "Reference book [n]",
+    "uzbek": "book for specific info",
+    "hint": "A book used to look up specific facts or information, such as a dictionary or atlas. Ex: A dictionary is an excellent reference book.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "ma'lumotnoma kitob"
+  },
+  {
+    "english": "Bedtime story [n]",
+    "uzbek": "story told before sleep",
+    "hint": "A story read or told to children at bedtime. Ex: My dad read me a bedtime story every night.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "uyqudan oldingi ertak"
+  },
+  {
+    "english": "Blockbuster [n]",
+    "uzbek": "very successful film/book",
+    "hint": "A film, book, or show that is hugely popular and commercially successful. Ex: That blockbuster made about 40 million dollars.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "katta muvaffaqiyatli film/kitob"
+  },
+  {
+    "english": "Action movie [n]",
+    "uzbek": "film with action/violence",
+    "hint": "A movie filled with exciting action scenes, chases, or fights (also: Kung Fu film). Ex: Jack has loved action movies since he was a teenager.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "jangari film"
+  },
+  {
+    "english": "Animated film [n]",
+    "uzbek": "cartoon movie",
+    "hint": "A movie made using drawings, CGI, or animation rather than live actors. Ex: After dinner, he likes watching an animated film.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "multfilm, animatsion film"
+  },
+  {
+    "english": "Horror films [n]",
+    "uzbek": "frightening scary movies",
+    "hint": "Films with a scary storyline and atmosphere meant to frighten viewers. Ex: Do you enjoy watching horror films?",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "qo'rqinchli filmlar"
+  },
+  {
+    "english": "Release [v]",
+    "uzbek": "launch or set free",
+    "hint": "To make a movie, book, or product available to the public (or set free). Ex: The movie will be released next month.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "chiqarmoq, namoyishga qo'ymoq"
+  },
+  {
+    "english": "Subtitle [n]",
+    "uzbek": "on-screen text translation",
+    "hint": "A written translation displayed at the bottom of a movie screen. Ex: The film is in Chinese with English subtitles.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "subtitr, ekrandagi tarjima yozuv"
+  },
+  {
+    "english": "A feast for the eyes and ears [n]",
+    "uzbek": "pleasant to watch/hear",
+    "hint": "Something that is extraordinarily enjoyable to watch and listen to. Ex: The movie truly was a feast for the eyes and ears.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "ko'z va quloq uchun zavq"
+  },
+  {
+    "english": "Censorship [n]",
+    "uzbek": "supervising or banning media",
+    "hint": "The official act of reviewing, restricting, or banning books, films, or broadcasts. Ex: They applied censorship to all radio stations in the country.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "senzura, nazorat"
+  },
+  {
+    "english": "Poetic [adj]",
+    "uzbek": "connected with poetry",
+    "hint": "Having the beauty, rhythm, or emotional style of poetry. Ex: The lyrics to some of the Beatles' songs were often quite poetic.",
+    "category": "Books and Films (16-30)",
+    "uz_meaning": "she'riy, nafis"
+  },
+  {
+    "english": "Action-packed [adj]",
+    "uzbek": "full of exciting events",
+    "hint": "Full of fast, thrilling events and nonstop action. Ex: My brother loves big-budget, action-packed movies.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "voqealarga boy, shiddatli"
+  },
+  {
+    "english": "Addictive [adj]",
+    "uzbek": "hard to stop enjoying",
+    "hint": "So enjoyable or absorbing that you quickly become hooked on it. Ex: Video games can be quite addictive for young kids.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "o'ziga o'rgatib qo'yadigan"
+  },
+  {
+    "english": "Creepy [adj]",
+    "uzbek": "scary, causing unease",
+    "hint": "Producing an unpleasant feeling of fear, eeriness, or unease. Ex: The house looked OK outside, but inside it was dark and creepy.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "vahimali, qo'rqinchli"
+  },
+  {
+    "english": "Dreary [adj]",
+    "uzbek": "sad, boring, depressing",
+    "hint": "Dull, sad, bleak, or depressing in mood. Ex: The song was dreary and repetitive.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "zerikarli, g'amgin"
+  },
+  {
+    "english": "Heartbreaking [adj]",
+    "uzbek": "making extremely sad",
+    "hint": "Causing overwhelming grief, sadness, or emotional pain. Ex: It was a heartbreaking story.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "yurakni ezadigan, achinarli"
+  },
+  {
+    "english": "Inspirational [adj]",
+    "uzbek": "motivating and encouraging",
+    "hint": "Making you feel enthusiastic, hopeful, or motivated to act. Ex: The quotes are very inspirational.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "ilhomlantiruvchi, ruhlantiruvchi"
+  },
+  {
+    "english": "Tear-jerking [adj]",
+    "uzbek": "sad, making you cry",
+    "hint": "Very tragic, touching, or emotional enough to make viewers cry. Ex: The film Annie is a tear-jerking story about an orphan.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "ko'zga yosh keltiradigan"
+  },
+  {
+    "english": "Box office hit [n]",
+    "uzbek": "huge ticket-selling movie",
+    "hint": "A movie that sells a massive number of tickets and earns huge profits. Ex: Her last film was a surprise box-office hit.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "kassabop film, xit kino"
+  },
+  {
+    "english": "E-reader [n]",
+    "uzbek": "electronic book device",
+    "hint": "A portable electronic device used for reading digital books and magazines. Ex: I want to read my books on my e-reader, not on my computer.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "elektron kitob qurilmasi"
+  },
+  {
+    "english": "From cover to cover [expr]",
+    "uzbek": "from beginning to end",
+    "hint": "Reading a book, magazine, or newspaper completely from start to finish. Ex: I read the newspaper from cover to cover on the train.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "boshidan oxirigacha"
+  },
+  {
+    "english": "Hardcover [n]",
+    "uzbek": "hard-bound book",
+    "hint": "A book bound with stiff, rigid covers (often cloth or leather). Ex: The novel was published in hardcover.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "qattiq muqovali kitob"
+  },
+  {
+    "english": "Page turner [n]",
+    "uzbek": "exciting, unputdownable book",
+    "hint": "A book so exciting or gripping that you cannot stop reading it. Ex: The book is a page-turner and I cannot take a break until I finish it.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "o'qib tugatmaguncha qo'yib bo'lmaydigan kitob"
+  },
+  {
+    "english": "Don't judge a book by its cover [expr]",
+    "uzbek": "don't judge by appearance",
+    "hint": "You shouldn't form an opinion about someone or something solely from outward appearance. Ex: I know I look serious in my picture, hope you don't judge a book by its cover.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "tashqi ko'rinishga qarab baho bermang"
+  },
+  {
+    "english": "Catch the latest movie [v]",
+    "uzbek": "see a new film",
+    "hint": "To go watch a film that has just come out in theaters. Ex: I am going to grab a pizza and catch the latest movie with my friends.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "yangi chiqqan filmni ko'rmoq"
+  },
+  {
+    "english": "Flick through [v]",
+    "uzbek": "browse book pages quickly",
+    "hint": "To turn through the pages of a book or magazine quickly without reading closely. Ex: She flicked through her diary, looking for the appointed date.",
+    "category": "Books and Films (31-45)",
+    "uz_meaning": "tez varaqlab ko'rmoq"
+  },
+  {
+    "english": "Know like a book [v]",
+    "uzbek": "know extremely well",
+    "hint": "To know a person or place thoroughly and completely. Ex: He has lived in this city his whole life and knows it like a book.",
+    "category": "Books and Films (46-46)",
+    "uz_meaning": "besh qo'ldek bilmoq"
+  }
+]

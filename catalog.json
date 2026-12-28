@@ -637,6 +637,13 @@
           "words": 13,
           "version": "8ea1422f",
           "added": "2026-12-28"
+        },
+        {
+          "id": "books-and-films",
+          "name": "Books and Films",
+          "words": 46,
+          "version": "f788f715",
+          "added": "2026-12-28"
         }
       ]
     },
