@@ -644,6 +644,13 @@
           "words": 46,
           "version": "f788f715",
           "added": "2026-12-28"
+        },
+        {
+          "id": "ielts-task-1-core",
+          "name": "IELTS Task 1 Core",
+          "words": 21,
+          "version": "b4321074",
+          "added": "2026-12-30"
         }
       ]
     },
