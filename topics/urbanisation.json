@@ -1,0 +1,408 @@
+[
+  {
+    "english": "Hometown [n]",
+    "uzbek": "birthplace city or town",
+    "hint": "The city or town where you were born or grew up. Ex: I am planning to go to my hometown this weekend.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "tug'ilgan shahar, vatan"
+  },
+  {
+    "english": "Born and raised in [expr]",
+    "uzbek": "born and grew up in",
+    "hint": "Used to say someone was born in a place and grew up there. Ex: I was born and raised in Sydney but moved to New York when I was 25.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "tug'ilib o'sgan"
+  },
+  {
+    "english": "Rustic [adj]",
+    "uzbek": "simple countryside style",
+    "hint": "Simple, old-fashioned, and typical of the countryside. Ex: The old temple in the small village had a rustic appearance.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "qishloqcha, sodda"
+  },
+  {
+    "english": "Get stuck [v]",
+    "uzbek": "unable to move forward",
+    "hint": "To be trapped or unable to escape from or move further. Ex: I get stuck in traffic on the way to my office sometimes.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "tiqilib qolmoq"
+  },
+  {
+    "english": "Sacred [adj]",
+    "uzbek": "holy, connected with God",
+    "hint": "Connected with God or religion and considered to be holy. Ex: We are not allowed to use a mobile phone in the sacred temple.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "muqaddas"
+  },
+  {
+    "english": "Metropolitan [n]",
+    "uzbek": "relating to big city",
+    "hint": "Relating to or connected with a large city and its surrounding areas. Ex: His family lives in the New York metropolitan area.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "yirik shaharga oid"
+  },
+  {
+    "english": "Commute [v]",
+    "uzbek": "travel home to work",
+    "hint": "To travel regularly between your home and place of work. Ex: Do you commute to school by bus?",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "ishga/o'qishga qatnamoq"
+  },
+  {
+    "english": "Peak traffic hours [n]",
+    "uzbek": "heaviest traffic time",
+    "hint": "The time of day when road traffic is at its heaviest. Ex: Taxis are difficult to catch on rainy days and during peak traffic hours.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "tirband soatlar"
+  },
+  {
+    "english": "Horn [n]",
+    "uzbek": "vehicle warning sound",
+    "hint": "A device in a vehicle that makes a loud warning sound. Ex: Can't you hear all the car horns honking behind us?",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "signal, gudok"
+  },
+  {
+    "english": "Honk [v]",
+    "uzbek": "sound a car horn",
+    "hint": "To make a loud warning sound with a vehicle horn. Ex: Tom honked his horn at the kids playing in the street.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "signal chalmoq"
+  },
+  {
+    "english": "Diverse [adj]",
+    "uzbek": "wide range of types",
+    "hint": "Showing a wide variety of people, cultures, or things. Ex: Sydney is a large city with people from diverse backgrounds.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "turli-tuman, rang-barang"
+  },
+  {
+    "english": "Heavy traffic congestion [n]",
+    "uzbek": "severe road jam",
+    "hint": "The state of having so many vehicles or people that moving is difficult. Ex: Heavy traffic congestion usually takes place on the roads in the morning.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "qattiq tirbandlik"
+  },
+  {
+    "english": "Slow down [v]",
+    "uzbek": "move more slowly",
+    "hint": "To reduce your speed and move more slowly. Ex: The road is quite bumpy, so you should slow down a bit.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "sekinlashmoq"
+  },
+  {
+    "english": "Chaotic [adj]",
+    "uzbek": "confused and disordered",
+    "hint": "Completely disorganized, noisy, or out of control. Ex: The traffic in the city is chaotic during the rush hour.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "tartibsiz, alg'ov-dalg'ov"
+  },
+  {
+    "english": "World-famous [adj]",
+    "uzbek": "known worldwide",
+    "hint": "Famous or widely recognized throughout the world. Ex: Harvard is a world-famous university.",
+    "category": "Urbanisation (1-15)",
+    "uz_meaning": "dunyoga mashhur"
+  },
+  {
+    "english": "Outskirts [n]",
+    "uzbek": "far edges of city",
+    "hint": "The outer parts of a town or city far from its center. Ex: She lives in a three-bedroom apartment on the outskirts of Paris.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "shahar chekkasi"
+  },
+  {
+    "english": "The rush hour [n]",
+    "uzbek": "busy traffic period",
+    "hint": "A time each day when roads and public transport are full of traffic. Ex: Traffic is very heavy during the rush hour.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "tig'iz payt"
+  },
+  {
+    "english": "Municipal [adj]",
+    "uzbek": "related to the city",
+    "hint": "Relating to a town, city, or its local government. Ex: The city is planning to build a municipal library.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "shahar boshqaruviga oid"
+  },
+  {
+    "english": "Traffic jam [n]",
+    "uzbek": "long line of stuck cars",
+    "hint": "A situation in which vehicles cannot move forward because of crowding. Ex: I was stuck in a traffic jam for two hours this morning.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "yo'l tirbandligi"
+  },
+  {
+    "english": "Facilities [n]",
+    "uzbek": "services and buildings",
+    "hint": "Buildings, equipment, or services provided for a particular purpose. Ex: The town has excellent sports facilities.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "sharoitlar, qulayliklar"
+  },
+  {
+    "english": "Eatery [n]",
+    "uzbek": "small cheap food place",
+    "hint": "A small place where people can buy and eat food. Ex: There's a good cheap eatery a few doors down.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "kichik ovqatlanish joyi"
+  },
+  {
+    "english": "Crowded [adj]",
+    "uzbek": "full of people",
+    "hint": "Filled with too many people or things. Ex: The road was crowded with various vehicles.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "gavjum, odam ko'p"
+  },
+  {
+    "english": "Modernise [v]",
+    "uzbek": "make more modern",
+    "hint": "To update or make something more modern and up to date. Ex: We're modernizing our kitchen with new appliances.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "zamonaviylashtirmoq"
+  },
+  {
+    "english": "Architecture [n]",
+    "uzbek": "building design style",
+    "hint": "The style, art, and design of buildings and structures. Ex: The architecture of that building was fantastic.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "me'morchilik, arxitektura"
+  },
+  {
+    "english": "Competitive [adj]",
+    "uzbek": "eager to win",
+    "hint": "Having a strong desire to win or perform better than others. Ex: Since he is very competitive, he always tries to beat my score.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "raqobatbardosh"
+  },
+  {
+    "english": "Challenging [adj]",
+    "uzbek": "difficult and interesting",
+    "hint": "Testing one's ability; difficult yet stimulating. Ex: Nursing is a very challenging and demanding career.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "qiyin, sinovli"
+  },
+  {
+    "english": "Dweller [n]",
+    "uzbek": "person living somewhere",
+    "hint": "A person who lives in a particular city, town, or area. Ex: Urban dwellers often accept noise as part of city life.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "aholi, yashovchi"
+  },
+  {
+    "english": "Outlet [n]",
+    "uzbek": "place selling goods",
+    "hint": "A shop or store that sells goods directly to customers. Ex: She bought her clothes at an outlet mall.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "savdo nuqtasi, do'kon"
+  },
+  {
+    "english": "Metropolis [n]",
+    "uzbek": "very large city",
+    "hint": "A very large, busy city, often the capital of a country. Ex: A modern metropolis needs a good integrated transport system.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "megapolis, yirik shahar"
+  },
+  {
+    "english": "Hustle and bustle [expr]",
+    "uzbek": "busy noisy activity",
+    "hint": "Busy, noisy, and energetic activity in a crowded place. Ex: I moved to the farm to escape the hustle and bustle of city life.",
+    "category": "Urbanisation (16-30)",
+    "uz_meaning": "shovqin-suron va tashvish"
+  },
+  {
+    "english": "Renovation [n]",
+    "uzbek": "repairing old buildings",
+    "hint": "The process of repairing and improving a building to good condition. Ex: The restaurant was closed due to its renovation.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "ta'mirlash, yangilash"
+  },
+  {
+    "english": "The lungs of the city [n]",
+    "uzbek": "green city air areas",
+    "hint": "Parks and green spaces in a city where the air is cleaner. Ex: Parks and green spaces are the lungs of the city.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "shahar o'pkasi (yashil hudud)"
+  },
+  {
+    "english": "Overcrowded [adj]",
+    "uzbek": "excessively full of people",
+    "hint": "Containing far too many people or things for the space. Ex: Too many poor people are living in overcrowded conditions.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "haddan tashqari gavjum"
+  },
+  {
+    "english": "A passer-by [n]",
+    "uzbek": "person walking past",
+    "hint": "A person who happens to be walking past in the street. Ex: He was rescued by a passer-by.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "yo'lovchi, o'tkinchi"
+  },
+  {
+    "english": "Modes of transport [n]",
+    "uzbek": "types of transport",
+    "hint": "Different kinds or means of traveling (also: means of transport). Ex: He uses a bicycle because it is a green mode of transport.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "transport turlari"
+  },
+  {
+    "english": "Residential areas [n]",
+    "uzbek": "areas with houses",
+    "hint": "Parts of a city containing mainly private homes where people live. Ex: He lives in a residential area far from factories.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "turar-joy hududlari"
+  },
+  {
+    "english": "Retirement home [n]",
+    "uzbek": "home for old people",
+    "hint": "A residence where older people live and are cared for by staff. Ex: When she was 75, my aunt went into a retirement home.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "qariyalar uyi"
+  },
+  {
+    "english": "Sanitation [n]",
+    "uzbek": "clean public hygiene",
+    "hint": "Keeping places clean and healthy through clean water and waste removal. Ex: A lack of clean water and sanitation causes serious diseases.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "sanitariya, gigiyena"
+  },
+  {
+    "english": "Emigration [n]",
+    "uzbek": "moving abroad permanently",
+    "hint": "The act of leaving your own country to live permanently in another. Ex: Emigration from Ireland increased after a widespread famine.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "boshqa davlatga ko'chib ketish"
+  },
+  {
+    "english": "Overconsumption [n]",
+    "uzbek": "consuming too much",
+    "hint": "The excessive act of using or eating far more than needed. Ex: Overconsumption of fat and sugar is a leading cause of obesity.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "ortiqcha iste'mol"
+  },
+  {
+    "english": "Exploitation [n]",
+    "uzbek": "using for profit",
+    "hint": "The use of natural resources or labor unfairly or for profit. Ex: Commercial exploitation of resources threatens our survival.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "ekspluatatsiya, suiiste'mol qilish"
+  },
+  {
+    "english": "Safeguard [v]",
+    "uzbek": "protect from harm",
+    "hint": "To protect someone or something from danger, harm, or damage. Ex: The industry has a duty to safeguard the interests of consumers.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "himoya qilmoq, asramoq"
+  },
+  {
+    "english": "Mitigate [v]",
+    "uzbek": "make less severe",
+    "hint": "To make something less harmful, painful, unpleasant, or serious. Ex: The doctor gave me a prescription to mitigate the pain.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "yumshatmoq, kamaytirmoq"
+  },
+  {
+    "english": "Inflated [adj]",
+    "uzbek": "unreasonably high price",
+    "hint": "Excessively or artificially high (about prices, costs, or numbers). Ex: The houses were sold at inflated prices.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "sun'iy oshirilgan (narx)"
+  },
+  {
+    "english": "Living standards [n]",
+    "uzbek": "wealth and comfort level",
+    "hint": "The level of money, comfort, and necessities available to people. Ex: Living standards have improved over the last century.",
+    "category": "Urbanisation (31-45)",
+    "uz_meaning": "turmush darajasi"
+  },
+  {
+    "english": "The hectic pace of life [n]",
+    "uzbek": "very busy chaotic life",
+    "hint": "A lifestyle that is constantly rushed, busy, and stressful. Ex: Today's hectic pace of life encourages fast food.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "shoshqaloq hayot sur'ati"
+  },
+  {
+    "english": "Downtown [adv]",
+    "uzbek": "city business center",
+    "hint": "The main business, commercial, or shopping center of a city. Ex: The skyscraper is in the downtown.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "shahar markazi"
+  },
+  {
+    "english": "Block of flats [n]",
+    "uzbek": "multi-apartment building",
+    "hint": "A large building divided into many separate apartments. Ex: It took us ages to get used to living in a block of flats.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "ko'p qavatli uy"
+  },
+  {
+    "english": "Upmarket [adj]",
+    "uzbek": "designed for the rich",
+    "hint": "Expensive and designed to appeal to wealthy customers. Ex: Japanese firms have moved steadily upmarket.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "hashamatli, qimmatbaho"
+  },
+  {
+    "english": "Posh [adj]",
+    "uzbek": "fashionable and expensive",
+    "hint": "Luxurious, stylish, wealthy, and attractive. Ex: Her posh bag was very expensive.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "hashamatli, boylarga xos"
+  },
+  {
+    "english": "Luxurious [adj]",
+    "uzbek": "expensive and comfortable",
+    "hint": "Very comfortable, elegant, and expensive. Ex: They spent their honeymoon in a luxurious hotel.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "rohatijon, hashamatli"
+  },
+  {
+    "english": "Sumptuous [adj]",
+    "uzbek": "splendid high quality",
+    "hint": "Splendid, costly, and impressive in quality. Ex: Her boyfriend treated her to a sumptuous meal.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "hashamatli, dabdabali"
+  },
+  {
+    "english": "Opulent [adj]",
+    "uzbek": "very rich and lavish",
+    "hint": "Wealthy, luxurious, and very impressive in appearance. Ex: He lived in an opulent mansion with many antiques.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "dabdabali, boyona"
+  },
+  {
+    "english": "Stressful [adj]",
+    "uzbek": "causing worry/pressure",
+    "hint": "Making someone feel anxious, worried, or mentally pressured. Ex: Being a manager can be stressful.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "asabiy, zo'riqtiruvchi"
+  },
+  {
+    "english": "Bustling [adj]",
+    "uzbek": "full of busy activity",
+    "hint": "Full of energetic noise, crowds, and lively activity. Ex: It is a bustling shopping mall.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "qaynagan, gavjum"
+  },
+  {
+    "english": "Nursing home [n]",
+    "uzbek": "care home for elderly",
+    "hint": "An institution where older people live and receive medical care. Ex: Her mother lives in a nursing home.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "parvarishli qariyalar uyi"
+  },
+  {
+    "english": "Medical care [n]",
+    "uzbek": "health care by doctors",
+    "hint": "Professional treatment and care provided by doctors or nurses. Ex: If she gets proper medical care, she will survive.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "tibbiy yordam"
+  },
+  {
+    "english": "Divorce rate [n]",
+    "uzbek": "ratio of divorces",
+    "hint": "The proportion or rate of marriages ending in divorce. Ex: The divorce rate has actually been decreasing for decades.",
+    "category": "Urbanisation (46-58)",
+    "uz_meaning": "ajralishlar darajasi"
+  }
+]

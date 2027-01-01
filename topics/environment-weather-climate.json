@@ -1,0 +1,436 @@
+[
+  {
+    "english": "Rubbish [n]",
+    "uzbek": "trash and garbage",
+    "hint": "Waste material, trash, or garbage thrown away. Ex: The streets were littered with rubbish.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "axlat, chiqindi"
+  },
+  {
+    "english": "Littering [n]",
+    "uzbek": "dropping trash outdoors",
+    "hint": "Dropping trash on the ground instead of in a bin. Ex: Littering is prohibited.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "axlat tashlash"
+  },
+  {
+    "english": "Unsorted [adj]",
+    "uzbek": "not sorted or grouped",
+    "hint": "Not categorized, separated, or arranged into groups. Ex: Most of the shirts were unsorted, so all colors were mixed together.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "saralanmagan"
+  },
+  {
+    "english": "Diminish [v]",
+    "uzbek": "become less or smaller",
+    "hint": "To go down, lessen, or become smaller in size or amount. Ex: After he took the aspirin, the pain diminished.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "kamaymoq, pasaymoq"
+  },
+  {
+    "english": "Throw something out [v]",
+    "uzbek": "discard or get rid of",
+    "hint": "To dispose of or discard something unwanted. Ex: She threw out all her old clothes to make space.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "tashlab yubormoq"
+  },
+  {
+    "english": "Waste treatment [n]",
+    "uzbek": "processing used materials",
+    "hint": "The process of treating waste materials safely so they cause less harm. Ex: Cleaner technologies in waste treatment and recycling are growing.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "chiqindini qayta ishlash"
+  },
+  {
+    "english": "Impact [n]",
+    "uzbek": "effect or influence",
+    "hint": "A strong effect or influence of something on something else. Ex: The bad weather had a significant impact on our profits.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "ta'sir, oqibat"
+  },
+  {
+    "english": "Freshen [v]",
+    "uzbek": "make cleaner or cooler",
+    "hint": "To make something feel newer, cleaner, cooler, or more pleasant. Ex: The rain freshened the air.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "tozalamoq, yangilamoq"
+  },
+  {
+    "english": "Sparkle [v]",
+    "uzbek": "shine brightly with flashes",
+    "hint": "To shine brightly with small flashes of light. Ex: The sky sparkled with brilliant stars.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "yarqiramoq, jilvalanmoq"
+  },
+  {
+    "english": "Drizzle [n]",
+    "uzbek": "light steady rain",
+    "hint": "Very light rain falling steadily in fine drops. Ex: The drizzle was so light that she didn't need an umbrella.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "mayda yomg'ir, shivalash"
+  },
+  {
+    "english": "Pollution [n]",
+    "uzbek": "dirtying air or water",
+    "hint": "The contamination of air, water, or land by harmful substances. Ex: Air pollution is a serious health hazard.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "ifloslanish"
+  },
+  {
+    "english": "Clear sky [n]",
+    "uzbek": "bright cloudless sky",
+    "hint": "A bright sky free from clouds or haze. Ex: The forecast was for a clear sky this morning.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "musaffo osmon"
+  },
+  {
+    "english": "Get rid of [v]",
+    "uzbek": "remove completely",
+    "hint": "To remove, abolish, or free yourself from something unwanted. Ex: We'll get rid of this old furniture.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "qutulmoq, yo'qotmoq"
+  },
+  {
+    "english": "Eco-friendly [adj]",
+    "uzbek": "harmless to environment",
+    "hint": "Not harmful or damaging to the environment. Ex: The government encourages people to use eco-friendly products.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "ekologik toza"
+  },
+  {
+    "english": "Emit [v]",
+    "uzbek": "release gas or radiation",
+    "hint": "To produce and discharge gases, smoke, or radiation. Ex: When the volcano exploded, it emitted clouds of smoke.",
+    "category": "Environment, Weather & Climate (1-15)",
+    "uz_meaning": "chiqarmoq, tarqatmoq"
+  },
+  {
+    "english": "Global warming [n]",
+    "uzbek": "rising Earth temperature",
+    "hint": "The gradual rise in Earth's average temperature due to greenhouse gases. Ex: Global warming has become a real problem for the earth.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "global isish"
+  },
+  {
+    "english": "In all weathers [expr]",
+    "uzbek": "in good or bad weather",
+    "hint": "Done regardless of whether the weather is good or bad. Ex: He goes out jogging in all weathers.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "har qanday ob-havoda"
+  },
+  {
+    "english": "Be spoiled by [v]",
+    "uzbek": "be ruined by",
+    "hint": "To be damaged or ruined by something unpleasant. Ex: Our camping trip was spoiled by bad weather.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "buzilmoq, barbod bo'lmoq"
+  },
+  {
+    "english": "Minimize [v]",
+    "uzbek": "reduce to lowest level",
+    "hint": "To reduce something unpleasant to the smallest possible amount. Ex: The risk of infections could be minimized if hospitals are clean.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "eng kam darajaga tushirmoq"
+  },
+  {
+    "english": "Contamination [n]",
+    "uzbek": "poisoning or dirtying",
+    "hint": "The act of polluting or poisoning something with a dangerous substance. Ex: People are suffering from the contamination of the water supply.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "zaharlanish, ifloslanish"
+  },
+  {
+    "english": "Devastate [v]",
+    "uzbek": "completely destroy",
+    "hint": "To destroy or ruin a place or thing completely. Ex: An entire town was devastated by an earthquake.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "vayron qilmoq"
+  },
+  {
+    "english": "Eliminate [v]",
+    "uzbek": "remove unwanted thing",
+    "hint": "To completely remove or get rid of something unnecessary. Ex: She's trying to eliminate fatty foods from her diet.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "yo'q qilmoq, bartaraf etmoq"
+  },
+  {
+    "english": "Gloomy [adj]",
+    "uzbek": "dark, sad, depressing",
+    "hint": "Dark, dim, or making someone feel sad and hopeless. Ex: The gloomy weather shows no sign of improving.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "qorong'i, g'amgin"
+  },
+  {
+    "english": "Freezing [adj]",
+    "uzbek": "very cold",
+    "hint": "Extremely cold, near or below freezing point (also: chilly). Ex: It's freezing outside!",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "qahraton, juda sovuq"
+  },
+  {
+    "english": "Boiling hot [adj]",
+    "uzbek": "very hot weather",
+    "hint": "Extremely hot, almost unbearable. Ex: The sun was boiling hot and reached 42 degrees!",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "jazirama issiq"
+  },
+  {
+    "english": "Mild [adj]",
+    "uzbek": "warm and pleasant",
+    "hint": "Pleasantly warm and gentle, not extreme (of weather). Ex: The weather in my country is mild but damp.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "mo'tadil, iliq"
+  },
+  {
+    "english": "Chilly [adj]",
+    "uzbek": "unpleasantly cold",
+    "hint": "Noticeably or uncomfortably cold. Ex: It's chilly today, so I think you should wear a coat.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "salqin, sovuq"
+  },
+  {
+    "english": "Degrees Celsius [n]",
+    "uzbek": "temperature scale",
+    "hint": "The metric scale used to measure temperature. Ex: Temperatures vary between 8 and 20 degrees Celsius.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "Selsiy darajasi"
+  },
+  {
+    "english": "Go below zero [v]",
+    "uzbek": "drop negative temperature",
+    "hint": "To fall to a negative temperature below 0°C. Ex: The temperature often goes below zero in January.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "noldan pastga tushmoq"
+  },
+  {
+    "english": "Cloudy weather [n]",
+    "uzbek": "sky full of clouds",
+    "hint": "Weather when the sky is covered with many clouds. Ex: I dislike cloudy weather.",
+    "category": "Environment, Weather & Climate (16-30)",
+    "uz_meaning": "bulutli ob-havo"
+  },
+  {
+    "english": "Rainy weather [n]",
+    "uzbek": "raining a lot",
+    "hint": "Weather marked by frequent or heavy rain. Ex: We went to the park in spite of the rainy weather.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "yomg'irli ob-havo"
+  },
+  {
+    "english": "Be drenched [adj]",
+    "uzbek": "completely soaked wet",
+    "hint": "To be soaked to the skin, completely wet. Ex: I was caught in a shower and was drenched to the skin.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "ivib ketmoq, shalabbo bo'lmoq"
+  },
+  {
+    "english": "Downpour [n]",
+    "uzbek": "a heavy rain",
+    "hint": "A sudden, very heavy fall of rain. Ex: The heavy downpour brought their picnic to an abrupt end.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "jala, kuchli yomg'ir"
+  },
+  {
+    "english": "Pour down [v]",
+    "uzbek": "to rain heavily",
+    "hint": "To rain very heavily and continuously. Ex: It has been pouring down since two o'clock.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "jala quymoq"
+  },
+  {
+    "english": "Humid [adj]",
+    "uzbek": "hot and uncomfortably wet",
+    "hint": "Containing a lot of moisture in the air, making it feel sticky. Ex: The recent hot, humid weather is affecting air quality.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "nam, dim"
+  },
+  {
+    "english": "Heavy snow [n]",
+    "uzbek": "lots of snow falling",
+    "hint": "A large amount of snow falling thickly. Ex: In spite of heavy snow, the game continued.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "qalin qor"
+  },
+  {
+    "english": "Snowstorm [n]",
+    "uzbek": "storm with heavy snow",
+    "hint": "A severe storm with strong winds and a large amount of snow. Ex: All the schools were closed due to a big snowstorm.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "qor bo'roni"
+  },
+  {
+    "english": "Windy weather [n]",
+    "uzbek": "lots of wind",
+    "hint": "Weather with strong or steady winds. Ex: I can fly my kite in windy weather.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "shamolli ob-havo"
+  },
+  {
+    "english": "Sunny weather [n]",
+    "uzbek": "bright direct sunlight",
+    "hint": "Weather with clear skies and bright sunshine. Ex: They wanted sunny weather for an enjoyable picnic.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "quyoshli ob-havo"
+  },
+  {
+    "english": "Sunshine [n]",
+    "uzbek": "direct light of sun",
+    "hint": "Warm, bright light shining directly from the sun. Ex: Despite the sunshine, the snow has not yet melted.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "quyosh nuri"
+  },
+  {
+    "english": "Changeable weather [n]",
+    "uzbek": "weather changing often",
+    "hint": "Weather that shifts suddenly and unpredictably. Ex: The accident was caused chiefly by changeable weather.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "o'zgaruvchan ob-havo"
+  },
+  {
+    "english": "Mild climate [n]",
+    "uzbek": "pleasant weather climate",
+    "hint": "A climate with gentle, pleasant temperatures year-round. Ex: Japan has a mild climate.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "mo'tadil iqlim"
+  },
+  {
+    "english": "Endangered species [n]",
+    "uzbek": "species near extinction",
+    "hint": "Animals or plants at serious risk of becoming extinct. Ex: The giant panda is an endangered species.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "yo'qolib ketish xavfidagi turlar"
+  },
+  {
+    "english": "Environmentally friendly [adj]",
+    "uzbek": "safe for environment",
+    "hint": "Designed not to harm the natural environment. Ex: Environmentally friendly materials help minimize pollution.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "tabiatga zarar yetkazmaydigan"
+  },
+  {
+    "english": "Exhaust fumes [n]",
+    "uzbek": "engine waste gases",
+    "hint": "Unpleasant or dangerous waste gases released from vehicles. Ex: Exhaust fumes from cars are poisoning the air.",
+    "category": "Environment, Weather & Climate (31-45)",
+    "uz_meaning": "avtomobil tutuni/gazlari"
+  },
+  {
+    "english": "Fossil fuels [n]",
+    "uzbek": "gas, coal, oil energy",
+    "hint": "Natural energy sources like coal, oil, and gas formed underground. Ex: Most of the fuels people burn are fossil fuels.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "qazilma yoqilg'ilar"
+  },
+  {
+    "english": "Greenhouse effect [n]",
+    "uzbek": "trapped atmospheric heat",
+    "hint": "Warming of Earth's atmosphere caused by trapped heat from gases. Ex: The greenhouse effect causes global warming.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "issiqxona effekti"
+  },
+  {
+    "english": "Natural disaster [n]",
+    "uzbek": "flood, quake, hurricane",
+    "hint": "A violent natural event causing great damage or loss of life. Ex: The flood in 1995 was the worst natural disaster in our country.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "tabiiy ofat"
+  },
+  {
+    "english": "Toxic waste [n]",
+    "uzbek": "harmful chemical waste",
+    "hint": "Industrial or chemical waste poisonous to living things. Ex: The company was fined for dumping toxic waste into the river.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "zaharli chiqindilar"
+  },
+  {
+    "english": "Become extinct [v]",
+    "uzbek": "stop existing forever",
+    "hint": "To die out completely and no longer exist on Earth. Ex: Unless whales are protected, they will become extinct.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "qirilib ketmoq, yo'qolmoq"
+  },
+  {
+    "english": "Be under threat [expr]",
+    "uzbek": "likely to be harmed",
+    "hint": "In danger of being damaged, destroyed, or made extinct. Ex: The house was under threat of demolition.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "xavf ostida bo'lmoq"
+  },
+  {
+    "english": "Get back to nature [expr]",
+    "uzbek": "live closer to nature",
+    "hint": "To spend time living simply and close to the natural world. Ex: We went on a camping trip to get back to nature.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "tabiat qo'yniga qaytmoq"
+  },
+  {
+    "english": "Biodiversity [n]",
+    "uzbek": "variety of living things",
+    "hint": "The variety of plant and animal life in a particular region. Ex: Biodiversity continues to decline each year.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "bioxilma-xillik"
+  },
+  {
+    "english": "Contaminated [adj]",
+    "uzbek": "polluted or poisoned",
+    "hint": "Made dirty, unsafe, or poisonous by chemicals or germs. Ex: Many coastal waters have been contaminated with heavy metals.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "zaharlangan, ifloslangan"
+  },
+  {
+    "english": "Deforestation [n]",
+    "uzbek": "cutting down forests",
+    "hint": "The clearing or cutting down of large areas of trees. Ex: Deforestation is destroying large areas of tropical rainforest.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "o'rmonlarni kesish"
+  },
+  {
+    "english": "Ecosystems [n]",
+    "uzbek": "regional plants/animals",
+    "hint": "All living plants, animals, and their environment in an area. Ex: Dynamite fishing is destructive to reef ecosystems.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "ekotizimlar"
+  },
+  {
+    "english": "Exhaust emissions [n]",
+    "uzbek": "gases released by cars",
+    "hint": "Waste gases released from vehicle engines into the air. Ex: Car manufacturers must cut down exhaust emissions.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "chiqindi gazlar"
+  },
+  {
+    "english": "Contaminate [v]",
+    "uzbek": "make dirty/poisonous",
+    "hint": "To pollute or poison water, air, or land with harmful substances. Ex: Industrial chemicals contaminate the atmosphere.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "ifloslantirmoq, zaharlamoq"
+  },
+  {
+    "english": "Discharge [v]",
+    "uzbek": "release harmful substances",
+    "hint": "To release gas, liquid, or chemicals into water or air. Ex: The factory was fined for discharging chemicals into the river.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "to'kmoq, chiqarib yubormoq"
+  },
+  {
+    "english": "Erosion [n]",
+    "uzbek": "wearing away by nature",
+    "hint": "The gradual wearing away of soil or rock by wind or water. Ex: Soil erosion was mitigated by planting trees.",
+    "category": "Environment, Weather & Climate (46-60)",
+    "uz_meaning": "yemirilish, eroziya"
+  },
+  {
+    "english": "Drought [n]",
+    "uzbek": "long period without rain",
+    "hint": "A long period of abnormally low rainfall causing water shortage. Ex: The area was constantly hit by drought.",
+    "category": "Environment, Weather & Climate (61-62)",
+    "uz_meaning": "qurg'oqchilik"
+  },
+  {
+    "english": "Recycle [v]",
+    "uzbek": "turn waste reusable",
+    "hint": "To process used materials like paper or plastic so they can be reused. Ex: We should recycle paper and bottles as often as we can.",
+    "category": "Environment, Weather & Climate (61-62)",
+    "uz_meaning": "qayta ishlamoq"
+  }
+]

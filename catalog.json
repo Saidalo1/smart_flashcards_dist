@@ -651,6 +651,20 @@
           "words": 21,
           "version": "b4321074",
           "added": "2026-12-30"
+        },
+        {
+          "id": "urbanisation",
+          "name": "Urbanisation",
+          "words": 58,
+          "version": "55763869",
+          "added": "2027-01-01"
+        },
+        {
+          "id": "environment-weather-climate",
+          "name": "Environment, Weather & Climate",
+          "words": 62,
+          "version": "983f34bf",
+          "added": "2027-01-01"
         }
       ]
     },
